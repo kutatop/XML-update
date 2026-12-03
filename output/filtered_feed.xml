@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-02 00:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-03 00:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -1751,7 +1751,7 @@
 <vendor>Картографія</vendor>
 <description>
 <![CDATA[Атлас + контурна карта. Загальна географія 6 клас. Державне науково-виробниче підприємство "Картографія".  Комплект включає в себе атлас і контурні карти. Атлас містить докладні карти з досліджуваних тем. Карти ілюструють і доповнюють текст будь-якого підручника по курсу. Контурні карти і завдання, що містяться в них, дозволяють поглибити і закріпити знання по досліджуваному курсу. Контрольні завдання дають можливість вчителю перевірити знання учня, а учневі - проявити свої знання і вміння творчо працювати з атласом і підручником.  Навчальний атлас-хрестоматія «Загальна географія» 6 клас підготовлено за двома модельними програмами, і він повністю відповідає програмі НУШ.  Атлас налічує 32 сторінки та містить багато діаграм, схем і картосхем, таблиць, графіків та ілюстрацій. Через те, що в атласі вміщено багато пояснювальної інформації, він зветься хрестоматією.  Зміст атласу розкривають наступні розділи та теми:  Розвиток географічних знань про Землю.    Уявлення про Землю в давнину. Стародавні відкриття та середньовічні подорожі. Грецькі поселення у Північному Причорномор’ї. Епоха Великих географічних відкриттів. Географія Нового часу. Відкриття та дослідження Антарктиди. Дослідження Арктики.    Закономірності руху Землі.    Види руху Землі та їхні наслідки.    Земля на плані та карті.    Способи зображення Землі. Змінювання масштабу. План місцевості. Умовні знаки. Орієнтування на місцевості. Зображення суші й вод на карті.    Літосфера.    Внутрішня будова Землі. Карта літосферних плит. Фізична карта півкуль.    Гідросфера.    Карта океанів. Північний Льодовитий океан. Склад гідросфери. Найбільші річки та озера.    Атмосфера.    Будова атмосфери. Кліматичні пояси та області світу. Кліматична карта світу.    Біосфера та ґрунти.    Природні зони світу. Ґрунти світу.    Земля – планета людей.    Народи та густота населення світу. Раси. Політична карта світу. Півкулі. Фізична карта України. Політична карта України.    При перевиданнях атласу враховано зміни, що відбуваються кожного року у нових освітніх програмах з географії закладів загальної середньої освіти України. На всіх картах проведено оновлення змісту за останніми статистичними даними. Географічні назви, відмітки висот, глибин, довжин річок, тощо змінені за найновішими даними відповідно останніх світових досліджень і викликів нового часу: на картах України оновлено географічні назви відповідно Закону про декомунізацію. Фотозображення замінено на більш якісні й змістовні. Видання має гриф Міністерства освіти і науки України та відповідає санітарному законодавству України.]]></description>
-<quantity_in_stock>91</quantity_in_stock>
+<quantity_in_stock>89</quantity_in_stock>
 <param name="Мова">українська</param>
 <param name="Вік">6 клас</param>
 <param name="Тип">Атлас+Контурні карти</param>
@@ -1997,7 +1997,7 @@
 <vendorCode>9789669464859</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/5-klas-2/nush-atlas-z-konturnymy-kartamy-piznaiemo-pryrodu-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>47</categoryId>
+<categoryId>56</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24075/nush_atlas_z_konturnimi_kartami_pizna_mo_prirodu_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -18082,30 +18082,7 @@
 <param name="ISBN">9789660738621</param>
 <param name="Формат, розмір">А4 (210*300 мм)</param>
 <param name="Видавництво">Підручники і посібники</param></offer>
-<offer id="26208" available="true" in_stock="true" selling_type="r" >
-<name>Візуалізований довідник Основа Помилкаріум. Моя українська правильна</name>
-<vendorCode>9786170039712</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/vizualizovanyi-dovidnyk-osnova-pomylkarium-moia-ukrainska-pravylna/</url>
-<currencyId>UAH</currencyId>
-<categoryId>73</categoryId>
-<price>270</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26208/vizualizovaniy_dovidnik_osnova_pomilkarium_moya_ukra_nska_pravilna.jpg</picture>
-<vendor>Основа</vendor>
-<description>
-<![CDATA[Візуазований довідник Основа Помилкаріум. Моя українська правильна. Росіянізми, неправильний нагол та вишуканаос, складнощі перекладу, обмежений словниковий запас — те, що заважає говорити українською вільно та правильно. Але не помиляється лише той, хто не робить нічого. Ми ж пропонуємо вчитися на своїх помилках і зробити їх союзниками у поліпшені своєї української.    «Помилкаріум» — унікальний проєкт, спрямований на допомогу всім, хто вивчає та вдосконалює українську. Тут ви не знайдете складної теорії та історії розвитку мови. На вас чекають приклади найпоширеніших помилок і варіанти їхнього виправлення. Матеріали книги — це 15-річний досвід авторки     «Помилкаріум» — ваш помічник з української мови. Вивчайте, говоріть вільно та вишукано!]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Юлія Дворецька</param>
-<param name="Мова">українська</param>
-<param name="Вік">6-99 років</param>
-<param name="Тип">довідник</param>
-<param name="Серія">Визуалізований довідник</param>
-<param name="Кількість сторінок">128</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170039712</param>
-<param name="Формат, розмір">А5 (150*210 мм)</param>
-<param name="Видавництво">Основа</param></offer>
+
 
 <offer id="26210" available="true" in_stock="true" selling_type="r" >
 <name>Математика Основа Цікаві завдання 2 клас</name>
@@ -20061,29 +20038,7 @@
 
 
 
-<offer id="26376" available="true" in_stock="true" selling_type="r" >
-<name>Візуалізований довідник Основа Новий український правопис в ілюстраціях Правила - легко та швидко</name>
-<vendorCode>9786170040008</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/vizualizovanyi-dovidnyk-osnova-novyi-ukrainskyi-pravopys-v-iliustratsiiakh-pravyla-lehko-ta-shvydko/</url>
-<currencyId>UAH</currencyId>
-<categoryId>73</categoryId>
-<price>250</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26376/vizualizovaniy_dovidnik_osnova_noviy_ukra_nskiy_pravopis_v_ilyustratsiyah_pravila_legko_ta_shvidko.jpg</picture>
-<vendor>Основа</vendor>
-<description>
-<![CDATA[Візуалізований довідник. Новий український правопис в ілюстраціях. Правила — легко та швидко. ВИД006.   Прагнете опанувати Новий Український правопис швидко і ґрунтовно? Пропонований посібник у коміксах та ілюстраціях допоможе вам. Найсуттєвіші зміни викладено докладно й стисло, проілюстровано для швидкого запам'ятовування. Посібник стане у пригоді школярам і їхнім батькам, вчителям і студентам вишів та всім охочим удосконалити знання української мови.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
-<param name="Автор">Коновалова М. В.</param>
-<param name="Мова">українська</param>
-<param name="Тип">Посібник для учня</param>
-<param name="Серія">Візуалізований довідник</param>
-<param name="Кількість сторінок">144</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">офсет</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">9786170040008</param>
-<param name="Формат, розмір">153х218 мм</param>
-<param name="Видавництво">Основа</param></offer>
+
 <offer id="26377" available="true" in_stock="true" selling_type="r" >
 <name>Візуалізований довідник Основа Цікаві домашні досліди для дітей 4–10 років Л. Пужайчереда, В. Карнаушенко</name>
 <vendorCode>9786170045416</vendorCode>
@@ -20389,56 +20344,99 @@
 
 
 
-<offer id="26409" available="true" in_stock="true" selling_type="r" >
-<name>Адвент-календар УЛА Ялинка</name>
-<vendorCode>9789662848311</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/advent-kalendar-ula-yalynka/</url>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<offer id="26433" available="true" in_stock="true" selling_type="r" >
+<name>Віршики-загадки УЛА Вирушай у подорож</name>
+<vendorCode>9789662848915</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-vyrushai-u-podorozh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>28</categoryId>
-<price>150</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26409/advent_kalendar_ula_yalinka.jpg</picture>
+<categoryId>139</categoryId>
+<price>45</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/26433/virshiki_zagadki_ula_virushay_u_podorozh.jpg</picture>
 <vendor>УЛА</vendor>
 <description>
-<![CDATA[Адвент-календар – Ялинка.   Разом із цією книжкою малюк підготується до зимових свят та проведе час в очікуванні Нового року цікаво та з користю. Видання містить великий плакат-календар на грудень, творчі й розвивальні завдання на кожен день місяця, 230 яскравих наліпок для виконання завдань і заповнення календаря, а також лист святому Миколаю та лист для планів на наступний рік.   Видання призначене для спільної роботи дорослих з дітьми дошкільного та молодшого шкільного віку.   Для чого потрібний адвент-календар  Ось і розпочалася зимова пора з низкою чарівних свят! Попереду день святого Миколая, католицьке Різдво й найочікуваніше свято – Новий рік! Щоб перетворити довге очікування на приємні спогади та встигнути підготуватися до свят, і потрібний цей чудовий адвент-календар! Адже тут ви знайдете:    яскравий великий плакат-календар у вигляді святкової ялинки для відліку кількості днів, що залишилися до Нового року;  захопливі завдання на кожен день, які допоможуть малюку підготуватися до свята й створити новорічний настрій; 230 барвистих наліпок для заповнення календаря й вико­нання завдань; лист святому Миколаю; лист з планами на наступний рік.    Працюючи з книгою, малюк власноруч виготовить новорічні прикраси й солодощі, розгадає ребуси, кросворди й загадки за допомогою наліпок, вивчить святкові вірші, напише листа святому Миколаю й проведе час незабутньо та з користю!  Як працювати з книгою     Вийміть плакат-календар і повісьте його на стіну. Новорічний відлік розпочато! Бажано почати роботу з книгою 1 грудня, адже саме на 31 день розрахований календар! Кожного дня, наприклад уранці, дайте дитині прочитати завдання. Для виконання деяких завдань малюку знадобиться ваша допомога, тому обов’язково прочитайте їх заздалегідь, щоб встигнути підготувати необхідні матеріали або продукти.    Упоравшись, малюк може відзначити потрібний день на плакаті за допомогою спеціальних наліпок. Одне виконане завдання – одна наліпка та на день ближче Новий рік! Нехай кожен день в очікуванні Нового року буде маленьким святом!]]></description>
+<![CDATA[Віршики-загадки – Вирушай у подорож.   Бажаєте познайомити малюка з машинами та транспортом так, щоб це було цікаво та весело? Тоді книжка «Вирушай у подорож» – неймовірна знахідка! У ній ви знайдете і зрозумілі віршики-загадки, і великі наліпки-відгадки, і яскраві панорамні картинки, які буде цікаво розглядати та досліджувати.  Видання розширить дитячий кругозір, допоможе розвинути дрібну моторику пальців рук, а також образне мислення й уяву.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
-<param name="Вік">5+</param>
-<param name="Тип">Розвиваючi книги</param>
-<param name="Серія">Адвент-календар</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2020</param>
+<param name="Вік">3+</param>
+<param name="Тип">Ігри з наліпками</param>
+<param name="Серія">Віршики-загадки</param>
+<param name="Кількість сторінок">8</param>
+<param name="Рік видання">2021</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662848311</param>
-<param name="Формат, розмір">20×28 см</param>
+<param name="ISBN">9789662848915</param>
+<param name="Формат, розмір">23,5×22 см</param>
 <param name="Видавництво">Ула</param></offer>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<offer id="26434" available="true" in_stock="true" selling_type="r" >
+<name>Віршики-загадки УЛА Нагодуй тваринок</name>
+<vendorCode>9789662848922</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-nahodui-tvarynok/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>45</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/26434/virshiki_zagadki_ula_nagoduy_tvarinok.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Віршики-загадки – Нагодуй тваринок.   Бажаєте познайомити малюка з тваринами та їхніми улюбленими ласощами так, щоб це було цікаво та весело? Тоді книжка «Нагодуй тваринок» – неймовірна знахідка! У ній ви знайдете і зрозумілі віршики-загадки, і великі наліпки-відгадки, і яскраві панорамні картинки, які буде цікаво розглядати та досліджувати.  Видання розширить дитячий кругозір, допоможе розвинути дрібну моторику пальців рук, а також образне мислення й уяву.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">3+</param>
+<param name="Тип">Ігри з наліпками</param>
+<param name="Серія">Віршики-загадки</param>
+<param name="Кількість сторінок">8</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9789662848922</param>
+<param name="Формат, розмір">23,5×22 см</param>
+<param name="Видавництво">Ула</param></offer>
+<offer id="26435" available="true" in_stock="true" selling_type="r" >
+<name>Віршики-загадки УЛА Упізнай малюка</name>
+<vendorCode>9789662848939</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-upiznai-maliuka/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>45</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/26435/virshiki_zagadki_ula_upiznay_malyuka.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Віршики-загадки – Упізнай малюка.   Бажаєте познайомити малюка з тваринами та їхніми дитинчатами так, щоб це було цікаво та весело? Тоді книжка «Упізнай малюка» – неймовірна знахідка! У ній ви знайдете і зрозумілі віршики-загадки, і великі наліпки-відгадки, і яскраві панорамні картинки, які буде цікаво розглядати та досліджувати. Видання розширить дитячий кругозір, допоможе розвинути дрібну моторику пальців рук, а також образне мислення й уяву.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">3+</param>
+<param name="Тип">Ігри з наліпками</param>
+<param name="Серія">Віршики-загадки</param>
+<param name="Кількість сторінок">8</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9789662848939</param>
+<param name="Формат, розмір">23,5×22 см</param>
+<param name="Видавництво">Ула</param></offer>
 
 
 
@@ -29399,7 +29397,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA["НУШ Атлас з контурними картами Оріон Я досліджую світ 4 клас  "         Атлас укладено відповідно до навчальної програми «Я досліджую світ» Нової української школи, містить такі карти й сюжети:        «Україна. Пам’ятки культури. Народні символи», де показано видатні пам’ятки культури й архітектури, серед них «7 чудес України», доповнена символами держави та народними символами.   «Країни та народи світу. Символи держав», де зображено ареали проживання різних народів світу (в обсязі навчальної програми), прапори держав і тварини-символи країн. Врізана карта «Європа» детальніше представляє країни- сусіди України.   «Північна півкуля Зоряного неба», де підписано українські назви сузір’їв і зірок. Доповнює карту малюнок для орієнтування за Полярною зорею.   «Місяць – природний супутник Землі» показує тільки видиму півкулю, створену за фотографіями NASA. Назви кратерів і морів підписані з відбором, не позначені ті, що були зняті з обліку Міжнародною астрономічною організацією впродовж останніх років. Асоціативними малюнками показані місця посадок найвідоміших штучних тіл на Місяці.   «Фізична карта півкуль Землі» ілюструє форми земної поверхні, умовними значками показані відомі вулкани та основні корисні копалини. Про різноманітність природи материків, мешканців океанів розповідає карта «Природні зони Землі».   «Фізична карта України» з корисними копалинами та врізаною картою «Ґрунти», а також карта «Природні зони України» показують найважливіші природні об’єкти та природні ресурси нашої країни. Використовуючи карти цього блоку, учні можуть надавати характеристики природним зонам, визначаючи рослини і тварин своєї місцевості, моделювати зв’язки між ними за схемою ланцюгів живлення.   «Людина і рукотворний світ» – карта, вперше вміщена в атлас для початкової школи. Для зображення основних підприємств з виробництва різноманітної продукції використано сучасні статистичні матеріали та розроблено систему художніх значків.   «Екологічний стан Землі» вперше ознайомить дітей початкової школи з територіями знеліснення, опустелювання, забруднення океанів нафтою, місцями радіаційних аварій, найбільш забрудненими містами й річками світу.   Карта «Охорона природи» створена на основі цифрової карти Protected Planet з використанням світової бази даних природоохоронних територій світу. Така інформація вперше друкується в Україні зі згоди організації Protected Planet.     На чотирьох сторінках контурних карт, що є вкладкою до атласу, подано географічні ігри «Сузір’я Великий та Малий Віз» та «Сонячна система», а також контурні карти світу й України з творчими завданнями.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Гільберг Т. Г.</param>
 <param name="Предмет">Я досліджую світ</param>
 <param name="Мова">українська</param>
@@ -34111,98 +34109,10 @@
 <param name="ISBN">9786175441367</param>
 <param name="Формат, розмір">21×30,5 см</param>
 <param name="Видавництво">Ула</param></offer>
-<offer id="27919" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Чистописання</name>
-<vendorCode>9786175441268</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-chystopysannia/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27919/kaligrafiya_dlya_vidminnika_ula_chistopisannya.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Чистописання   Цей зошит допоможе дитині закріпити навички письма букв та їхніх поєднань у словах. На кожній сторінці — обов’язковий зразок і пунктирні шаблони для відшліфування навички. Цікаві завдання доведуть каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441367</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="27920" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Прописи для лівші</name>
-<vendorCode>9786175441251</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-propysy-dlia-livshi/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27920/kaligrafiya_dlya_vidminnika_ula_propisi_dlya_livshi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Прописи для лівші    Цей зошит розроблено для творчого малюка, що пише лівою. Усі зразки розміщено праворуч, щоб їх було видно під час роботи. Пунктирні шаблони цифр, математичних знаків, фігур, букв і слів подано на кожній сторінці для відшліфування навички письма. Цікаві завдання і приклади допоможуть довести каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441251</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="27921" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Математичні прописи</name>
-<vendorCode>9786175441244</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-matematychni-propysy/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27921/kaligrafiya_dlya_vidminnika_ula_matematichni_propisi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Математичні прописи    Цей зошит допоможе дитині закріпити навички письма цифр, математичних знаків, чисел, малювання фігур і візерунків. На кожній сторінці — обов’язковий зразок і пунктирні шаблони для відшліфування навички. Цікаві завдання і приклади допоможуть довести каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441244</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="27922" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Виправлення почерку</name>
-<vendorCode>9786175441237</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-vypravlennia-pocherku/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27922/kaligrafiya_dlya_vidminnika_ula_vipravlennya_pocherku.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Виправлення почерку    Цей зошит допоможе дитині потренувати дрібну моторику пальців рук, закріпити навички письма літер та їхніх поєднань у словах, потренувати пам’ять й увагу в процесі списування речень і тексту, поданих прописними та друкованими літерами. Цікаві завдання доведуть каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441237</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
+
+
+
+
 
 
 
@@ -40858,30 +40768,7 @@
 <param name="ISBN">9789660742123</param>
 <param name="Формат, розмір">В5 (180*250 мм)</param>
 <param name="Видавництво">Підручники і посібники</param></offer>
-<offer id="28768" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер для мозку. Малюємо двома руками 5-7 років АССА Нова школа для малят</name>
-<vendorCode>9786177877508</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-dlia-mozku-maliuiemo-dvoma-rukamy-5-7-rokiv-assa-nova-shkola-dlia-maliat/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>80</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/28768/trenazher_dlya_mozku_malyu_mo_dvoma_rukami_5_7_rokiv_assa_nova_shkola_dlya_malyat.jpg</picture>
-<vendor>АССА</vendor>
-<description>
-<![CDATA[Тренажер для мозку. Малюємо двома руками Серія: Нова школа для малят. (Н.Ф. Риндіна.)  Основна мета посібника «Тренажер для мозку. Малюємо двома руками» — допомогти дитині однаково розвинути ліву і праву півкулі мозку, адже такий розвиток є запорукою гармонійного розвитку і успішного навчання. Найпростіший і веселий спосіб такого розвитку — малювання обома руками одночасно. Одночасна дія обома руками не тільки гармонізує роботу лівої та правої півкуль головного мозку, а й покращує зорово-моторну координацію, тренує пам’ять, увагу, дрібну і крупну моторику, знижує втомлюваність, полегшує навчання читати і писати, розвиває фантазію та уяву.  Чому варто придбати: Завдання в зошиті розміщено в певному порядку, який, по-перше, є реалізацією успішного педагогічного досвіду автора, по-друге, обґрунтований новітніми дослідженнями в галузі нейропсихології.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">Риндіна Н.Ф.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">тренажер</param>
-<param name="Серія">Нова школа для малят</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-7877-50-8</param>
-<param name="Формат, розмір">205 х 275 мм.</param>
-<param name="Видавництво">АССА</param></offer>
+
 
 
 <offer id="28771" available="true" in_stock="true" selling_type="r" >
@@ -44736,7 +44623,7 @@
 <vendorCode>9789669463487</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryroda-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>16</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29639/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_priroda_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -45396,7 +45283,7 @@
 <vendorCode>9786177403448</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/opovidky-pro-tvaryn-belkar-knyha-opovidannia-veselka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29683/opovidki_pro_tvarin_belkar_kniga_opovidannya_veselka.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -45465,7 +45352,7 @@
 <vendorCode>9786177403325</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/nezvychaini-darunky-belkar-knyha-veselka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29686/nezvichayni_darunki_belkar_kniga_veselka.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -46112,9 +45999,53 @@
 
 
 
+<offer id="29722" available="true" in_stock="true" selling_type="r" >
+<name>Пан Коцький Белкар-книга Казки. Читання по складах. Промінець</name>
+<vendorCode>9789661694575</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/pan-kotskyi-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29722/pan_kotskiy_belkar_kniga_kazki_chitannya_po_skladah_prominets.jpg</picture>
+<vendor>Белкар-книга</vendor>
+<description>
+<![CDATA[Пан Коцький. Казки. Читання по складах. Промінець  Ця збірка казок - для наймолодших читачів, які роблять перші кроки в читанні. Книга призначена для вироблення в дітей навичок техніки читання текстів по складах. До збірки ввійшли відомі українські народні казки. Читаючи їх, малята навчаться відрізняти добро від зла, здійснювати гарні вчинки, бути добрими, справедливими, захищати менших, поважати старших.  Для дітей дошкільного та молодшого шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">народні казки</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-7 років</param>
+<param name="Тип">книга</param>
+<param name="Серія">Промінець</param>
+<param name="Кількість сторінок">48</param>
+<param name="Тип паперу">кольоровий, крейдований</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-1694-57-5</param>
+<param name="Формат, розмір">220х168 мм</param>
+<param name="Видавництво">Белкар-книга</param></offer>
 
-
-
+<offer id="29724" available="true" in_stock="true" selling_type="r" >
+<name>Подорож у казку Белкар-книга Казки. Читання по складах. Промінець</name>
+<vendorCode>9789668816864</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/podorozh-u-kazku-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29724/podorozh_u_kazku_belkar_kniga_kazki_chitannya_po_skladah_prominets.jpg</picture>
+<vendor>Белкар-книга</vendor>
+<description>
+<![CDATA[Подорож у казку. Казки. Читання по складах. Промінець  Ця збірка казок - для наймолодших читачів, які роблять перші кроки в читанні. Книга призначена для вироблення в дітей навичок техніки читання текстів по складах. До збірки ввійшли відомі народні та авторські казки. Читаючи їх, малята навчаться відрізняти добро від зла, здійснювати гарні вчинки - захищати менших, поважати старших.  Для дітей дошкільного та молодшого шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">народні казки</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-7 років</param>
+<param name="Тип">книга</param>
+<param name="Серія">Промінець</param>
+<param name="Кількість сторінок">48</param>
+<param name="Тип паперу">кольоровий, крейдований</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-8816-86-4</param>
+<param name="Формат, розмір">220х168 мм</param>
+<param name="Видавництво">Белкар-книга</param></offer>
 <offer id="29725" available="true" in_stock="true" selling_type="r" >
 <name>Дванадцять місяців Белкар-книга Вірші, казки, оповідання. Промінець</name>
 <vendorCode>9786177403110</vendorCode>
@@ -46190,7 +46121,7 @@
 <vendorCode>9789661694506</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/naiharnisha-mama-belkar-knyha-kazky-prominets-sukhomlynskyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29729/naygarnisha_mama_belkar_kniga_kazki_prominets_suhomlinskiy.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -46208,7 +46139,29 @@
 <param name="ISBN">978-966-1694-50-6</param>
 <param name="Формат, розмір">220х168 мм</param>
 <param name="Видавництво">Белкар-книга</param></offer>
-
+<offer id="29730" available="true" in_stock="true" selling_type="r" >
+<name>Мишача рада Белкар-книга Українські народні казки. Читання по складах. Промінець</name>
+<vendorCode>9789661694384</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/myshacha-rada-belkar-knyha-ukrainski-narodni-kazky-chytannia-po-skladakh-prominets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29730/mishacha_rada_belkar_kniga_ukra_nski_narodni_kazki_chitannya_po_skladah_prominets.jpg</picture>
+<vendor>Белкар-книга</vendor>
+<description>
+<![CDATA[Мишача рада. Українські народні казки. Читання по складах. Промінець  Ця збірка казок - для наймолодших читачів, які роблять перші кроки в читанні. Книга призначена для вироблення в дітей навичок техніки читання текстів по складах. До збірки ввійшли відомі українські народні казки. Читаючи їх, малята навчаться відрізняти добро від зла, здійснювати гарні вчинки, бути добрими, справедливими, захищати менших, поважати старших.  Для дітей дошкільного та молодшого шкільного віку.]]></description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Автор">народні казки</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-8 років</param>
+<param name="Тип">книга</param>
+<param name="Серія">Промінець</param>
+<param name="Кількість сторінок">48</param>
+<param name="Тип паперу">кольоровий, крейдований</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-1694-38-4</param>
+<param name="Формат, розмір">220х168 мм</param>
+<param name="Видавництво">Белкар-книга</param></offer>
 <offer id="29731" available="true" in_stock="true" selling_type="r" >
 <name>Малечі про цікаві речі Белкар-книга Промінець</name>
 <vendorCode>9789668816895</vendorCode>
@@ -46377,7 +46330,7 @@
 <vendorCode>9789668816499</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/nezvychaini-pryhody-i-taiemnytsi-belkar-knyha-skarbnychka-shkoliara-kostetskyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>240</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29740/nezvichayni_prigodi_i_ta_mnitsi_belkar_kniga_skarbnichka_shkolyara_kostetskiy.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -46400,7 +46353,7 @@
 <vendorCode>9789661694445</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/odynytsia-z-obmanom-belkar-knyha-piatirka-z-khvostykom-super-b-z-frykadelkamy-skarbnychka-shkoliara-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>336</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29741/odinitsya_z_obmanom_belkar_kniga_p_yatirka_z_hvostikom_super_b_z_frikadelkami_skarbnichka_shkolyara_nestayko.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -47338,7 +47291,7 @@
 <vendorCode>9789669462695</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/1-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryrodoznavstvo-1-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>14</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29859/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_prirodoznavstvo_1_2_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -47360,7 +47313,7 @@
 <vendorCode>1210088</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-suspilstvo-istoriia-kultura-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>16</categoryId>
 <price>201</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29860/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_suspilstvo_istoriya_kultura_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -47384,7 +47337,7 @@
 <vendorCode>9789669462879</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/6-klas-1/atlas-ukrainoznavstvo-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>47</categoryId>
+<categoryId>56</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29862/atlas_ukra_noznavstvo_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -47406,7 +47359,7 @@
 <vendorCode>9789669463449</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/atlas-ukrainoznavstvo-7-8-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>49</categoryId>
+<categoryId>58</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29863/atlas_ukra_noznavstvo_7_8_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -56789,98 +56742,10 @@
 
 
 
-<offer id="30990" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА Розвиваємо навички письма. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443750</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-rozvyvaiemo-navychky-pysma-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30990/kaligrafichniy_trenazher_ula_rozviva_mo_navichki_pisma_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Розвиваємо навички письма  Це видання створене, щоб допомогти дитині розвинути навички письма. У книзі подано пунктиром різні лінії, малюнки, фігури й візерунки, а також підібрано цікаві ігрові завдання з наліпками, що сприятимуть закріпленню вивченого матеріалу. Зошит допоможе покращити якість почерку, потренувати пам’ять та увагу, розвинути уяву та мислення, адже на його сторінках дитина буде одночасно писати обома руками, штрихувати, проходити лабіринти, доповнювати логічні послідовності, шукати відмінності й розфарбовувати.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-375-0</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="30991" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА  Вправи для гарного почерку. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443743</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-vpravy-dlia-harnoho-pocherku-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30991/kaligrafichniy_trenazher_ula_vpravi_dlya_garnogo_pocherku_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Вправи для гарного почерку  Це видання створене, щоб допомогти дитині відпрацювати навички гарного письма. У книзі є сторінки в косу лінію, клітинку й лінію, на яких подано пунктиром різні лінії, фігури й візерунки, а також підібрано цікаві ігрові завдання з наліпками, що сприятимуть закріпленню вивченого матеріалу. Зошит допоможе покращити якість почерку, потренувати пам’ять та увагу, розвинути уяву та мислення, адже на його сторінках дитина буде одночасно писати обома руками, домальовувати малюнки, проходити лабіринти, шукати відмінності й розфарбовувати.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-374-3</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="30992" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА Пишемо цифри й обчислюємо. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443736</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-tsyfry-y-obchysliuiemo-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30992/kaligrafichniy_trenazher_ula_pishemo_tsifri_y_obchislyu_mo_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Пишемо цифри й обчислюємо  Це видання створене, щоб допомогти дитині навчитися писати цифри, співвідносити їх із певною кількістю та потренуватися обчислювати вирази. У книзі подано пунктиром елементи цифр, цифри й математичні знаки, а також підібрано тематичні ігрові завдання з наліпками, що сприятимуть закріпленню матеріалу. Зошит допоможе розвинути дрібну моторику, уяву та мислення, потренувати пам’ять та увагу, адже на його сторінках дитина буде обчислювати вирази, працювати з нерівностями та складати їх самостійно за малюнками, малювати фігури та розфарбовувати.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-373-6</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="30993" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА Пишемо букви й слова. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443729</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-bukvy-y-slova-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30993/kaligrafichniy_trenazher_ula_pishemo_bukvi_y_slova_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Пишемо букви й слова  Це видання створене, щоб допомогти дитині навчитися чи відпрацювати вміння писати друковані літери. У книзі подано пунктиром елементи букв, букви й прості слова по клітинках і лініях, а також підібрано тематичні ігрові завдання з наліпками, що сприятимуть закріпленню вивченого матеріалу. Зошит допоможе розвинути дрібну моторику, уяву й мислення, потренувати пам’ять та увагу, адже на його сторінках дитина буде шукати букви, поєднувати їх у слова, розфарбовувати елементи й наводити малюнки по пунктиру.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-372-9</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
+
+
+
+
 <offer id="30994" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Літній тренажер УЛА Українська мова. Я йду в 5 клас Царенко, Будянська</name>
 <vendorCode>9786175444146</vendorCode>
@@ -57724,7 +57589,7 @@
 <vendorCode>9786177403493</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/opovidky-z-babusynykh-klubochkiv-belkar-knyha-svit-kazky-n-trishch/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>380</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31109/opovidki_z_babusinih_klubochkiv_belkar_kniga_svit_kazki_n_trishch.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -61744,7 +61609,30 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-8370-67-1</param>
 <param name="Видавництво">Генеза</param></offer>
-
+<offer id="31542" available="true" in_stock="true" selling_type="r" >
+<name>Хрестоматія для читання. Твори для дітей Основа для дітей 3-6 років</name>
+<vendorCode>9786170043726</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/khrestomatiia-dlia-chytannia-tvory-dlia-ditei-osnova-dlia-ditei-3-6-rokiv/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>290</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/31542/hrestomatiya_dlya_chitannya_tvori_dlya_ditey_osnova_dlya_ditey_3_6_rokiv.jpg</picture>
+<vendor>Основа</vendor>
+<description>
+<![CDATA[Хрестоматія для читання. Твори для дітей. Хрестоматію для читання дітям створено відповідно до чинних програм. У книжці зібрано найкращі зразки дитячої художньої літератури, які подано з урахуванням можливостей і перспективного розвитку дошкільників. Видання містить цікаві та доступні твори, спрямовані на забезпечення загального мовленнєвого розвитку дошкільників і формування в них інтересу до художньої літератури. Вихователі знайдуть у хрестоматії якісний матеріал для змістовних занять, батьки — для плідного спілкування з дитиною, малюки — корисну й цікаву розвагу.    Для дітей від 3 до 6 років та вихователів закладів дошкільної освіти.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">А. С. Васильцова В. А. Єфіменко</param>
+<param name="Мова">українська</param>
+<param name="Вік">3-6 років</param>
+<param name="Тип">Хрестоматія</param>
+<param name="Серія">ЗДО. Вихователю</param>
+<param name="Кількість сторінок">208</param>
+<param name="Рік видання">2025</param>
+<param name="Тип паперу">офсет, чорно-біла</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9786170043726</param>
+<param name="Формат, розмір">А-5</param>
+<param name="Видавництво">Основа</param></offer>
 <offer id="31543" available="true" in_stock="true" selling_type="r" >
 <name>Моя перша читанка. Крок 2. Основа Кулаченко</name>
 <vendorCode>9786170043481</vendorCode>
@@ -69140,78 +69028,9 @@
 <param name="ISBN">9786170999498</param>
 <param name="Формат, розмір">165х210 мм</param>
 <param name="Видавництво">Ранок</param></offer>
-<offer id="31975" available="true" in_stock="true" selling_type="r" >
-<name>Стартуємо разом. Логічні вправи: зошит для дітей 5-7 років Крок до НУШ Ранок (Ващенко О.Л.)</name>
-<vendorCode>9786170959249</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-lohichni-vpravy-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>75</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31975/startu_mo_razom_logichni_vpravi_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Стартуємо разом. Логічні вправи: зошит для дітей 5-7 років Крок до НУШ  Посібник призначений для роботи з дітьми 5–7 років, які збираються йти до школи, та може використовуватися як додатковий зошит у 1 класі. У ньому пропонуються логічні завдання на ознайомлення з поняттями «ліворуч», «праворуч», «над», «у», «біля», «спільне», «відмінне», «однакове», «пара», «порядок дій» тощо, вправи на порівняння, добір, лічбу. Також зошит містить загадки, графічні вправи, завдання на малювання, домальовування, розмальовування та штрихування. На сторінках посібника розміщено QR­коди, за допомогою яких можна швидко перейти до додаткового матеріалу у вигляді презентацій та аудіозаписів.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
-<param name="Автор">Ващенко О.Л.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">Зошит-посібник</param>
-<param name="Серія">Стартуємо разом</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2025</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170959249</param>
-<param name="Формат, розмір">165х235 мм</param>
-<param name="Видавництво">Ранок</param></offer>
-<offer id="31976" available="true" in_stock="true" selling_type="r" >
-<name>Стартуємо разом. Усна лічба: зошит для дітей 5-7 років Крок до НУШ Ранок (Ващенко О.Л.)</name>
-<vendorCode>9786170959256</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-usna-lichba-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>75</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31976/startu_mo_razom_usna_lichba_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Стартуємо разом. Усна лічба: зошит для дітей 5-7 років Крок до НУШ  Посібник призначений для роботи з дітьми 5-7 років, які збираються йти до школи, та може використовуватися як додатковий зошит у 1 класі. У ньому пропонуються завдання на ознайомлення з цифрами від 0 до 9, обчислення виразів, складання та розв’язування задач, порівняння чисел, кількості зображених предметів, логічні вправи. Також посібник містить вірші про цифри, віршовані задачі. Крім того, дітям пропонується малювати по клітинках, учитися писати цифри та математичні знаки, малювати, домальовувати й розфарбовувати предмети. На сторінках посібника розміщено QR-коди, за допомогою яких можна швидко перейти до додаткового матеріалу у вигляді презентацій та аудіозаписів.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
-<param name="Автор">Ващенко О.Л.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">Зошит-посібник</param>
-<param name="Серія">Стартуємо разом</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2025</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170959256</param>
-<param name="Формат, розмір">165х235 мм</param>
-<param name="Видавництво">Ранок</param></offer>
-<offer id="31977" available="true" in_stock="true" selling_type="r" >
-<name>Стартуємо разом. Букви, звуки та склади: зошит для дітей 5-7 років Крок до НУШ Ранок (Ващенко О.Л.)</name>
-<vendorCode>9786170959195</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-bukvy-zvuky-ta-sklady-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>75</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31977/startu_mo_razom_bukvi_zvuki_ta_skladi_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Стартуємо разом. Букви, звуки та склади: зошит для дітей 5–7 років Крок до НУШ  Посібник призначений для роботи з дітьми 5–7 років, які збираються йти до школи, та може використовуватися як додатковий зошит у 1 класі. У ньому пропонуються завдання на ознайомлення зі звуками та буквами української абетки, опрацювання звукових схем, поділу слів на склади, визначення наголосу тощо. На сторінках зошита діти навчаться складати речення за схемами та малюнками, поєднувати звуки в склади, а склади – у слова, робити звуковий аналіз слів, розрізняти звуки. Посібник також містить скоромовки, чистомовки, загадки, вірші про букви. Крім того, дошкільнятам пропонується штрихувати, наводити, домальовувати елементи букв, «заховані» в зображеннях предметів і тварин, тобто готувати руку до написання букв. На сторінках посібника розміщено QR-коди, за допомогою яких можна швидко перейти до додаткового матеріалу у вигляді презентацій та аудіозаписів.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
-<param name="Автор">Ващенко О.Л.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">Зошит-посібник</param>
-<param name="Серія">Стартуємо разом</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2025</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170959195</param>
-<param name="Формат, розмір">165х235 мм</param>
-<param name="Видавництво">Ранок</param></offer>
+
+
+
 
 
 
@@ -87426,7 +87245,7 @@
 <vendorCode>9786170044488</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/chytanka-osnova-stezhkamy-chytannia-1-klas-iuliia-bardakova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>141</categoryId>
 <price>290</price>
 <picture>https://knigovan.com/image/catalog/products/33514/chitanka-osnova-stezhkami-chitannya-1-klas-yul-ya-bardakova-1.jpg</picture>
 <vendor>Основа</vendor>
