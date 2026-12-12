@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-12 00:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-12 12:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -22413,7 +22413,7 @@
 <vendor>Ранок</vendor>
 <description>
 <![CDATA[НУШ 4 клас. Я досліджую світ АТЛАС + контурні карти  та навчальні презентації Атлас створений відповідно до Типової освітньої програми, розробленої під керівництвом О.Я. Савченко та Р.Б. Шияна до інтегрованого курсу «Я досліджую світ» 4 клас. Повнокольорове видання містить карти, схеми, діаграми, а також контурні карти для наочності. Сторінки атласу демонструють природу материків та океанів, їх різноманітність. Посібник стане у пригоді як для сучасних здобувачів освіти, так і для вчителів.]]></description>
-<quantity_in_stock>97</quantity_in_stock>
+<quantity_in_stock>76</quantity_in_stock>
 <param name="Автор">Назаренко А. А.</param>
 <param name="Предмет">Я досліджую світ</param>
 <param name="Мова">українська</param>
@@ -23621,54 +23621,8 @@
 
 
 
-<offer id="26803" available="true" in_stock="true" selling_type="r" >
-<name>Лабиринтики УЛА Приключения Говорунчика 6+</name>
-<vendorCode>9786175440209</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/holovolomky-krosvordy-labirynty/labyryntyky-ula-prykliuchenyia-hovorunchyka-6/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>36</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26803/labirintiki_ula_priklyucheniya_govorunchika_6.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Лабіринтики – Пригоди Говорунчика 6+.  Говорунчик запрошує дітей на пошуки пригод! Разом з ним вони подорожуватимуть морями й океанами, літатимуть серед кульок, питимуть смачний чай, шукаючи правильний шлях у кожному лабіринті.  Яскраві малюнки, великі наліпки та цікаві завдання допоможуть малюкам розвинути увагу, логічне мислення, фантазію та дрібну моторику пальців рук.]]></description>
-<quantity_in_stock>99</quantity_in_stock>
-<param name="Автор">Сікора Ю.О.</param>
-<param name="Мова">українська</param>
-<param name="Вік">6+</param>
-<param name="Тип">Ігри з наліпками</param>
-<param name="Серія">Лабіринтики</param>
-<param name="Кількість сторінок">16</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175440209</param>
-<param name="Формат, розмір">17×23,5 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="26804" available="true" in_stock="true" selling_type="r" >
-<name>Лабиринтики УЛА Приключения Рудика 6+</name>
-<vendorCode>9786175440216</vendorCode>
-<url>https://knigovan.com/dozvillia-ihry/holovolomky-krosvordy-labirynty/labyryntyky-ula-prykliuchenyia-rudyka-6/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>36</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26804/labirintiki_ula_priklyucheniya_rudika_6.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Лабіринтики – Пригоди Рудика 6+.  Рудик запрошує дітей на пошуки пригод! Разом з ним вони створюватимуть снігові скульптури, кататимуться на автодромі, відпочиватимуть у дитячому таборі, шукаючи правильний шлях у кожному лабіринті.  Яскраві малюнки, великі наліпки та цікаві завдання допоможуть малюкам розвинути увагу, логічне мислення, фантазію та дрібну моторику пальців рук.]]></description>
-<quantity_in_stock>99</quantity_in_stock>
-<param name="Автор">Сікора Ю.О.</param>
-<param name="Мова">українська</param>
-<param name="Вік">6+</param>
-<param name="Тип">Ігри з наліпками</param>
-<param name="Серія">Лабіринтики</param>
-<param name="Кількість сторінок">16</param>
-<param name="Рік видання">2021</param>
-<param name="Тип паперу">кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175440216</param>
-<param name="Формат, розмір">17×23,5 см</param>
-<param name="Видавництво">Ула</param></offer>
+
+
 
 
 
@@ -78497,7 +78451,30 @@
 <param name="Формат, розмір">145x200 мм</param>
 <param name="Видавництво">Час Майстрів</param></offer>
 
-
+<offer id="32900" available="true" in_stock="true" selling_type="r" >
+<name>Мія вимовляє перші звуки. 0+ Основа Матусина бібліотечка Наталія Бірченко</name>
+<vendorCode>9786170045164</vendorCode>
+<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/knyzhky-dlia-maliukiv/miia-vymovliaie-pershi-zvuky-0-osnova-matusyna-bibliotechka-nataliia-birchenko/</url>
+<currencyId>UAH</currencyId>
+<categoryId>138</categoryId>
+<price>90</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/32900/miya_vimovlya_pershi_zvuki_0_osnova_matusina_bibliotechka_nataliya_birchenko.jpg</picture>
+<vendor>Основа</vendor>
+<description>
+<![CDATA[Мія вимовляє перші звуки. 0+. Серія: Матусина бібліотечка. «Мія вимовляє перші звуки» — книжка для малюків з перших місяців життя! Цю збірку римованих звуконаслідувань створено, щоб допомогти батькам на першому етапі розвитку мовлення дитини. Легкі, короткі примовки навчать малюка наслідувати звуки живої природи і предметів, перетворюючи розвиток на веселу гру. Що ви знайдете в книжці?    Легкі для запам’ятовування римовані тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення. Звуки живої природи та предметів з оточення дитини: «Няв-няв», «Біп-біп», «Гав-гав» — для формування навичок звуконаслідування. Яскраві ілюстрації для зацікавлення дитини спільним читанням змалку.    Головна мета книжки — стимулювати розвиток мовлення, артикуляції, слухового сприйняття та уваги малюка. Ця книжка подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">Наталія Бірченко</param>
+<param name="Мова">українська</param>
+<param name="Вік">1+</param>
+<param name="Тип">книга</param>
+<param name="Серія">Матусина бібліотечка</param>
+<param name="Кількість сторінок">48</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9786170045164</param>
+<param name="Формат, розмір">168х166 мм</param>
+<param name="Видавництво">Основа</param></offer>
 
 <offer id="32902" available="true" in_stock="true" selling_type="r" >
 <name>Чаросвіт Основа Казки на 5 хвилин для добрих сновидінь Чабанова дітям від 3 років</name>
