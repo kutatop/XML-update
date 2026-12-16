@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-15 00:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-16 00:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -1997,7 +1997,7 @@
 <vendorCode>9789669464859</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/5-klas-2/nush-atlas-z-konturnymy-kartamy-piznaiemo-pryrodu-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>47</categoryId>
+<categoryId>56</categoryId>
 <price>150</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/24075/nush_atlas_z_konturnimi_kartami_pizna_mo_prirodu_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -11242,7 +11242,7 @@
 <vendor>Пiдручники i посiбники</vendor>
 <description>
 <![CDATA[Книжка "Літературне джерельце: книжка для читання. 2 клас  " містить науково-пізнавальні, художні твори українських та зарубіжних авторів, казки, приказки, прислів’я, загадки на теми для додаткового читання, які відповідають вимогам Державного стандарту початкової освіти, Типовій освітній програмі з читання за редакцією О. Я. Савченко та Типовій освітній програмі для початкової школи за редакцією Р. Б. Шияна. Творчі й логічні завдання в кінці кожної теми допоможуть дітям краще зрозуміти прочитане.      Для учнів, учителів, батьків, вихователів, усіх, хто цікавиться питанням навчання, виховання і розвитку дітей.]]></description>
-<quantity_in_stock>8</quantity_in_stock>
+<quantity_in_stock>3</quantity_in_stock>
 <param name="Автор">Кордуба Н.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -20272,56 +20272,99 @@
 
 
 
-<offer id="26409" available="true" in_stock="true" selling_type="r" >
-<name>Адвент-календар УЛА Ялинка</name>
-<vendorCode>9789662848311</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/advent-kalendar-ula-yalynka/</url>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<offer id="26433" available="true" in_stock="true" selling_type="r" >
+<name>Віршики-загадки УЛА Вирушай у подорож</name>
+<vendorCode>9789662848915</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-vyrushai-u-podorozh/</url>
 <currencyId>UAH</currencyId>
-<categoryId>28</categoryId>
-<price>150</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26409/advent_kalendar_ula_yalinka.jpg</picture>
+<categoryId>139</categoryId>
+<price>45</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/26433/virshiki_zagadki_ula_virushay_u_podorozh.jpg</picture>
 <vendor>УЛА</vendor>
 <description>
-<![CDATA[Адвент-календар – Ялинка.   Разом із цією книжкою малюк підготується до зимових свят та проведе час в очікуванні Нового року цікаво та з користю. Видання містить великий плакат-календар на грудень, творчі й розвивальні завдання на кожен день місяця, 230 яскравих наліпок для виконання завдань і заповнення календаря, а також лист святому Миколаю та лист для планів на наступний рік.   Видання призначене для спільної роботи дорослих з дітьми дошкільного та молодшого шкільного віку.   Для чого потрібний адвент-календар  Ось і розпочалася зимова пора з низкою чарівних свят! Попереду день святого Миколая, католицьке Різдво й найочікуваніше свято – Новий рік! Щоб перетворити довге очікування на приємні спогади та встигнути підготуватися до свят, і потрібний цей чудовий адвент-календар! Адже тут ви знайдете:    яскравий великий плакат-календар у вигляді святкової ялинки для відліку кількості днів, що залишилися до Нового року;  захопливі завдання на кожен день, які допоможуть малюку підготуватися до свята й створити новорічний настрій; 230 барвистих наліпок для заповнення календаря й вико­нання завдань; лист святому Миколаю; лист з планами на наступний рік.    Працюючи з книгою, малюк власноруч виготовить новорічні прикраси й солодощі, розгадає ребуси, кросворди й загадки за допомогою наліпок, вивчить святкові вірші, напише листа святому Миколаю й проведе час незабутньо та з користю!  Як працювати з книгою     Вийміть плакат-календар і повісьте його на стіну. Новорічний відлік розпочато! Бажано почати роботу з книгою 1 грудня, адже саме на 31 день розрахований календар! Кожного дня, наприклад уранці, дайте дитині прочитати завдання. Для виконання деяких завдань малюку знадобиться ваша допомога, тому обов’язково прочитайте їх заздалегідь, щоб встигнути підготувати необхідні матеріали або продукти.    Упоравшись, малюк може відзначити потрібний день на плакаті за допомогою спеціальних наліпок. Одне виконане завдання – одна наліпка та на день ближче Новий рік! Нехай кожен день в очікуванні Нового року буде маленьким святом!]]></description>
+<![CDATA[Віршики-загадки – Вирушай у подорож.   Бажаєте познайомити малюка з машинами та транспортом так, щоб це було цікаво та весело? Тоді книжка «Вирушай у подорож» – неймовірна знахідка! У ній ви знайдете і зрозумілі віршики-загадки, і великі наліпки-відгадки, і яскраві панорамні картинки, які буде цікаво розглядати та досліджувати.  Видання розширить дитячий кругозір, допоможе розвинути дрібну моторику пальців рук, а також образне мислення й уяву.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Смирнова К. В.</param>
 <param name="Мова">українська</param>
-<param name="Вік">5+</param>
-<param name="Тип">Розвиваючi книги</param>
-<param name="Серія">Адвент-календар</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2020</param>
+<param name="Вік">3+</param>
+<param name="Тип">Ігри з наліпками</param>
+<param name="Серія">Віршики-загадки</param>
+<param name="Кількість сторінок">8</param>
+<param name="Рік видання">2021</param>
 <param name="Тип паперу">кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9789662848311</param>
-<param name="Формат, розмір">20×28 см</param>
+<param name="ISBN">9789662848915</param>
+<param name="Формат, розмір">23,5×22 см</param>
 <param name="Видавництво">Ула</param></offer>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<offer id="26434" available="true" in_stock="true" selling_type="r" >
+<name>Віршики-загадки УЛА Нагодуй тваринок</name>
+<vendorCode>9789662848922</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-nahodui-tvarynok/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>45</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/26434/virshiki_zagadki_ula_nagoduy_tvarinok.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Віршики-загадки – Нагодуй тваринок.   Бажаєте познайомити малюка з тваринами та їхніми улюбленими ласощами так, щоб це було цікаво та весело? Тоді книжка «Нагодуй тваринок» – неймовірна знахідка! У ній ви знайдете і зрозумілі віршики-загадки, і великі наліпки-відгадки, і яскраві панорамні картинки, які буде цікаво розглядати та досліджувати.  Видання розширить дитячий кругозір, допоможе розвинути дрібну моторику пальців рук, а також образне мислення й уяву.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">3+</param>
+<param name="Тип">Ігри з наліпками</param>
+<param name="Серія">Віршики-загадки</param>
+<param name="Кількість сторінок">8</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9789662848922</param>
+<param name="Формат, розмір">23,5×22 см</param>
+<param name="Видавництво">Ула</param></offer>
+<offer id="26435" available="true" in_stock="true" selling_type="r" >
+<name>Віршики-загадки УЛА Упізнай малюка</name>
+<vendorCode>9789662848939</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/virshyky-zahadky-ula-upiznai-maliuka/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>45</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/26435/virshiki_zagadki_ula_upiznay_malyuka.jpg</picture>
+<vendor>УЛА</vendor>
+<description>
+<![CDATA[Віршики-загадки – Упізнай малюка.   Бажаєте познайомити малюка з тваринами та їхніми дитинчатами так, щоб це було цікаво та весело? Тоді книжка «Упізнай малюка» – неймовірна знахідка! У ній ви знайдете і зрозумілі віршики-загадки, і великі наліпки-відгадки, і яскраві панорамні картинки, які буде цікаво розглядати та досліджувати. Видання розширить дитячий кругозір, допоможе розвинути дрібну моторику пальців рук, а також образне мислення й уяву.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">3+</param>
+<param name="Тип">Ігри з наліпками</param>
+<param name="Серія">Віршики-загадки</param>
+<param name="Кількість сторінок">8</param>
+<param name="Рік видання">2021</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">9789662848939</param>
+<param name="Формат, розмір">23,5×22 см</param>
+<param name="Видавництво">Ула</param></offer>
 
 
 
@@ -20828,56 +20871,58 @@
 <param name="Формат, розмір">140х210 мм.</param>
 <param name="Видавництво">Весна</param></offer>
 <offer id="26527" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностика на відмінно Весна Шпаргалка з української мови Початкова школа 1-4 клас</name>
-<vendorCode>978-617-686-713-3</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-ukrainskoi-movy-pochatkova-shkola-1-4-klas/</url>
+<name>НУШ Діагностика на відмінно Весна Шпаргалка з української мови початкова школа 1-4 клас, Гребенькова, 2026 рік</name>
+<vendorCode>9786176867133</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-ukrainskoi-movy-pochatkova-shkola-1-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>65</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26527/nush_diagnostika_na_vidminno_vesna_shpargalka_z_ukra_nsko_movi_pochatkova_shkola_1_4_klas.jpg</picture>
+<picture>https://knigovan.com/image/catalog/products/26527/nush-d-agnostika-na-v-dm-nno-vesna-shpargalka-z-ukra-nsko-movi-pochatkova-shkola-1-4-klas-1.jpeg</picture>
 <vendor>Весна</vendor>
 <description>
-<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка з української мови. Початкова школа.   Видання складено відповідно до Програми Нової української школи з української мови (Типові освітні програми під керівництвом О. Я. Савченко та Р. Б. Шияна). Навчальний посібник містить основні правила й визначення, стислі пояснення з предмета, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
+<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка з української мови. Початкова школа. Видання складено відповідно до Програми Нової української школи з української мови (Типові освітні програми під керівництвом О. Я. Савченко та Р. Б. Шияна). Навчальний посібник містить основні правила й визначення, стислі пояснення з предмета, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Гребенькова Л.О.</param>
+<param name="Предмет">Українська мова</param>
 <param name="Мова">українська</param>
 <param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник з української мови</param>
+<param name="Тип">Посібник для учня</param>
 <param name="Серія">Діагностика на відмінно</param>
 <param name="Кількість сторінок">24</param>
-<param name="Рік видання">2024</param>
+<param name="Рік видання">2026</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-713-3</param>
 <param name="Формат, розмір">140x210 мм</param>
 <param name="Видавництво">Весна</param></offer>
 <offer id="26528" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностика на відмінно Весна Шпаргалка з математики Початкова школа 1- 4 клас</name>
-<vendorCode>978-617-686-716-6</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-matematyky-pochatkova-shkola-1-4-klas/</url>
+<name>НУШ Діагностика на відмінно Весна Шпаргалка з математики початкова школа 1-4 клас, 2025 рік</name>
+<vendorCode>9786176867166</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-matematyky-pochatkova-shkola-1-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>65</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/26528/nush_diagnostika_na_vidminno_vesna_shpargalka_z_matematiki_pochatkova_shkola_1_4_klas.jpg</picture>
+<picture>https://knigovan.com/image/catalog/products/26528/nush-d-agnostika-na-v-dm-nno-vesna-shpargalka-z-matematiki-pochatkova-shkola-1-4-klas-1.jpeg</picture>
 <vendor>Весна</vendor>
 <description>
-<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка з математики. Початкова школа.   Видання складено відповідно до Програми Нової української школи з математики (Типові освітні програми під керівництвом О. Я. Савченко та Р. Б. Шияна). Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, основи геометрії, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
+<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка з математики. Початкова школа. Видання складено відповідно до Програми Нової української школи з математики (Типові освітні програми під керівництвом О. Я. Савченко та Р. Б. Шияна). Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, основи геометрії, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
 <quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Мещерякова К.С.</param>
+<param name="Предмет">Математика</param>
 <param name="Мова">українська</param>
 <param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник з математики</param>
+<param name="Тип">Посібник для учня</param>
 <param name="Серія">Діагностика на відмінно</param>
 <param name="Кількість сторінок">24</param>
-<param name="Рік видання">2024</param>
+<param name="Рік видання">2025</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-716-6</param>
 <param name="Формат, розмір">140x210 мм</param>
 <param name="Видавництво">Весна</param></offer>
 <offer id="26529" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностика на відмінно Весна Шпаргалка з англійської мови Початкова школа 1-4 клас</name>
-<vendorCode>978-617-686-677-0</vendorCode>
+<name>НУШ Діагностика на відмінно Весна Шпаргалка з англійської мови початкова школа 1-4 клас</name>
+<vendorCode>9786176866770</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-anhliiskoi-movy-pochatkova-shkola-1-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
@@ -20885,44 +20930,45 @@
 <picture>https://knigovan.com/image/catalog/unixml/54/26529/nush_diagnostika_na_vidminno_vesna_shpargalka_z_angliysko_movi_pochatkova_shkola_1_4_klas.jpg</picture>
 <vendor>Весна</vendor>
 <description>
-<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка з англійської мови. Початкова школа.   Видання складено відповідно до програми Нової української школи з англійської мови для учнів 1–4 класів загальноосвітніх навчальних закладів. Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, усі види розбору, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
+<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка з англійської мови. Початкова школа. Видання складено відповідно до програми Нової української школи з англійської мови для учнів 1–4 класів загальноосвітніх навчальних закладів. Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, усі види розбору, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
 <quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Мясоєдова С.В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник</param>
+<param name="Тип">Посібник для учня</param>
 <param name="Серія">Діагностика на відмінно</param>
 <param name="Кількість сторінок">24</param>
-<param name="Рік видання">2021</param>
+<param name="Рік видання">2023</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-677-0</param>
-<param name="Формат, розмір">150х205 мм</param>
+<param name="Формат, розмір">140х210 мм</param>
 <param name="Видавництво">Весна</param></offer>
 <offer id="26530" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностика на відмінно Весна Шпаргалка Я досліджую світ Початкова школа 1-4 клас</name>
-<vendorCode>978-617-686-718-0</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/nush-diahnostyka-na-vidminno-vesna-shparhalka-ya-doslidzhuiu-svit-pochatkova-shkola-1-4-klas/</url>
+<name>НУШ Діагностика на відмінно Весна Шпаргалка Я досліджую світ початкова школа 1-4 клас, Хитра</name>
+<vendorCode>9786176867180</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/dovidnyky-1/nush-diahnostyka-na-vidminno-vesna-shparhalka-ya-doslidzhuiu-svit-pochatkova-shkola-1-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>65</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/26530/nush_diagnostika_na_vidminno_vesna_shpargalka_ya_doslidzhuyu_svit_pochatkova_shkola_1_4_klas.jpg</picture>
 <vendor>Весна</vendor>
 <description>
-<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка "Я досліджую світ". Початкова школа.  Видання складено відповідно до оновленої програми з предмету "Я досліджую світ" для учнів 1-4 класів загальноосвітніх навчальних закладів.  Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, дозволяє працювати на уроці та вдома.     Посібник призначений для учнів і вчителів початкової школи.]]></description>
+<![CDATA[НУШ. Діагностика на відмінно. Шпаргалка "Я досліджую світ". Початкова школа. Видання складено відповідно до оновленої програми з предмету "Я досліджую світ" для учнів 1-4 класів загальноосвітніх навчальних закладів.  Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, дозволяє працювати на уроці та вдома.     Посібник призначений для учнів і вчителів початкової школи.]]></description>
 <quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Хитра З. М.</param>
 <param name="Предмет">Я досліджую світ</param>
 <param name="Мова">українська</param>
 <param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник для вчителя та учня</param>
+<param name="Тип">Посібник для учня</param>
 <param name="Серія">Діагностика на відмінно</param>
 <param name="Кількість сторінок">36</param>
-<param name="Рік видання">2022</param>
+<param name="Рік видання">2025</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-718-0</param>
-<param name="Формат, розмір">155*205 мм.</param>
+<param name="Формат, розмір">140x210 мм</param>
 <param name="Видавництво">Весна</param></offer>
 <offer id="26531" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Щоденник Весна Першокласний помічник зі смайликами</name>
@@ -27244,30 +27290,7 @@
 <param name="ISBN">978-966-429-547-2</param>
 <param name="Формат, розмір">210 х 140 х 13 мм</param>
 <param name="Видавництво">Школа</param></offer>
-<offer id="27202" available="true" in_stock="true" selling_type="r" >
-<name>Секретник Зосі з вулиці Котячої Школа Книга 9 Агнєшка Тишка</name>
-<vendorCode>978-966-429-607-3</vendorCode>
-<url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/sekretnyk-zosi-z-vulytsi-kotiachoi-shkola-knyha-9-ahnieshka-tyshka/</url>
-<currencyId>UAH</currencyId>
-<categoryId>141</categoryId>
-<price>150</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27202/sekretnik_zosi_z_vulitsi_kotyacho_shkola_kniga_9_agn_shka_tishka.jpg</picture>
-<vendor>Школа</vendor>
-<description>
-<![CDATA[Секретник Зосі з вулиці Котячої Книга 9 Агнєшка Тишка  «Секретник Зосі з вулиці Котячої» — це чудовий подарунок не тільки для фанатів серії, але й для кожного, хто не любить нудьгувати! Він містить багато інтерактивних творчих завдань, ідеї для малювання та ворожіння, створення коміксів, розслідувань та різноманітних святкувань. І звичайно, є місце для анкети друзів і таємних записів. Створи разом із Зосею власну книжку і добре порозважайся!]]></description>
-<quantity_in_stock>1</quantity_in_stock>
-<param name="Автор">Агнєшка Тишка</param>
-<param name="Мова">українська</param>
-<param name="Вік">8+</param>
-<param name="Тип">Книга</param>
-<param name="Серія">Зося з вулиці Котячої</param>
-<param name="Кількість сторінок">224</param>
-<param name="Рік видання">2020</param>
-<param name="Тип паперу">офсет</param>
-<param name="Тип обкладинки">тверда</param>
-<param name="ISBN">978-966-429-607-3</param>
-<param name="Формат, розмір">210 х 150 х 19 мм</param>
-<param name="Видавництво">Школа</param></offer>
+
 <offer id="27203" available="true" in_stock="true" selling_type="r" >
 <name>Сюзанка хитрує Школа Дорота Сувальська</name>
 <vendorCode>978-966-429-520-5</vendorCode>
@@ -33924,98 +33947,10 @@
 <param name="ISBN">9786175441367</param>
 <param name="Формат, розмір">21×30,5 см</param>
 <param name="Видавництво">Ула</param></offer>
-<offer id="27919" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Чистописання</name>
-<vendorCode>9786175441268</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-chystopysannia/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27919/kaligrafiya_dlya_vidminnika_ula_chistopisannya.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Чистописання   Цей зошит допоможе дитині закріпити навички письма букв та їхніх поєднань у словах. На кожній сторінці — обов’язковий зразок і пунктирні шаблони для відшліфування навички. Цікаві завдання доведуть каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441367</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="27920" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Прописи для лівші</name>
-<vendorCode>9786175441251</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-propysy-dlia-livshi/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27920/kaligrafiya_dlya_vidminnika_ula_propisi_dlya_livshi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Прописи для лівші    Цей зошит розроблено для творчого малюка, що пише лівою. Усі зразки розміщено праворуч, щоб їх було видно під час роботи. Пунктирні шаблони цифр, математичних знаків, фігур, букв і слів подано на кожній сторінці для відшліфування навички письма. Цікаві завдання і приклади допоможуть довести каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441251</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="27921" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Математичні прописи</name>
-<vendorCode>9786175441244</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-matematychni-propysy/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27921/kaligrafiya_dlya_vidminnika_ula_matematichni_propisi.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Математичні прописи    Цей зошит допоможе дитині закріпити навички письма цифр, математичних знаків, чисел, малювання фігур і візерунків. На кожній сторінці — обов’язковий зразок і пунктирні шаблони для відшліфування навички. Цікаві завдання і приклади допоможуть довести каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441244</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="27922" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфія для відмінника УЛА Виправлення почерку</name>
-<vendorCode>9786175441237</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafiia-dlia-vidminnyka-ula-vypravlennia-pocherku/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>44</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/27922/kaligrafiya_dlya_vidminnika_ula_vipravlennya_pocherku.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфія для відмінника — Виправлення почерку    Цей зошит допоможе дитині потренувати дрібну моторику пальців рук, закріпити навички письма літер та їхніх поєднань у словах, потренувати пам’ять й увагу в процесі списування речень і тексту, поданих прописними та друкованими літерами. Цікаві завдання доведуть каліграфію дитини до позначки «відмінно», а наліпки для самооцінювання урізноманітнять роботу із зошитом.      Видання призначене для дітей старшого дошкільного та молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Автор">Сіліч С. О.</param>
-<param name="Мова">українська</param>
-<param name="Тип">посібник для дітей</param>
-<param name="Серія">Каліграфія для відмінника</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786175441237</param>
-<param name="Формат, розмір">17×23 см</param>
-<param name="Видавництво">Ула</param></offer>
+
+
+
+
 
 
 
@@ -40649,30 +40584,7 @@
 <param name="ISBN">9789660742123</param>
 <param name="Формат, розмір">В5 (180*250 мм)</param>
 <param name="Видавництво">Підручники і посібники</param></offer>
-<offer id="28768" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер для мозку. Малюємо двома руками 5-7 років АССА Нова школа для малят</name>
-<vendorCode>9786177877508</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/trenazher-dlia-mozku-maliuiemo-dvoma-rukamy-5-7-rokiv-assa-nova-shkola-dlia-maliat/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>80</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/28768/trenazher_dlya_mozku_malyu_mo_dvoma_rukami_5_7_rokiv_assa_nova_shkola_dlya_malyat.jpg</picture>
-<vendor>АССА</vendor>
-<description>
-<![CDATA[Тренажер для мозку. Малюємо двома руками Серія: Нова школа для малят. (Н.Ф. Риндіна.)  Основна мета посібника «Тренажер для мозку. Малюємо двома руками» — допомогти дитині однаково розвинути ліву і праву півкулі мозку, адже такий розвиток є запорукою гармонійного розвитку і успішного навчання. Найпростіший і веселий спосіб такого розвитку — малювання обома руками одночасно. Одночасна дія обома руками не тільки гармонізує роботу лівої та правої півкуль головного мозку, а й покращує зорово-моторну координацію, тренує пам’ять, увагу, дрібну і крупну моторику, знижує втомлюваність, полегшує навчання читати і писати, розвиває фантазію та уяву.  Чому варто придбати: Завдання в зошиті розміщено в певному порядку, який, по-перше, є реалізацією успішного педагогічного досвіду автора, по-друге, обґрунтований новітніми дослідженнями в галузі нейропсихології.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">Риндіна Н.Ф.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">тренажер</param>
-<param name="Серія">Нова школа для малят</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-7877-50-8</param>
-<param name="Формат, розмір">205 х 275 мм.</param>
-<param name="Видавництво">АССА</param></offer>
+
 
 
 <offer id="28771" available="true" in_stock="true" selling_type="r" >
@@ -44505,7 +44417,7 @@
 <vendorCode>9789669463487</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryroda-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>16</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29639/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_priroda_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -45165,7 +45077,7 @@
 <vendorCode>9786177403448</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/opovidky-pro-tvaryn-belkar-knyha-opovidannia-veselka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29683/opovidki_pro_tvarin_belkar_kniga_opovidannya_veselka.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -45234,7 +45146,7 @@
 <vendorCode>9786177403325</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/nezvychaini-darunky-belkar-knyha-veselka/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>170</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29686/nezvichayni_darunki_belkar_kniga_veselka.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -45881,9 +45793,53 @@
 
 
 
+<offer id="29722" available="true" in_stock="true" selling_type="r" >
+<name>Пан Коцький Белкар-книга Казки. Читання по складах. Промінець</name>
+<vendorCode>9789661694575</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/pan-kotskyi-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29722/pan_kotskiy_belkar_kniga_kazki_chitannya_po_skladah_prominets.jpg</picture>
+<vendor>Белкар-книга</vendor>
+<description>
+<![CDATA[Пан Коцький. Казки. Читання по складах. Промінець  Ця збірка казок - для наймолодших читачів, які роблять перші кроки в читанні. Книга призначена для вироблення в дітей навичок техніки читання текстів по складах. До збірки ввійшли відомі українські народні казки. Читаючи їх, малята навчаться відрізняти добро від зла, здійснювати гарні вчинки, бути добрими, справедливими, захищати менших, поважати старших.  Для дітей дошкільного та молодшого шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">народні казки</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-7 років</param>
+<param name="Тип">книга</param>
+<param name="Серія">Промінець</param>
+<param name="Кількість сторінок">48</param>
+<param name="Тип паперу">кольоровий, крейдований</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-1694-57-5</param>
+<param name="Формат, розмір">220х168 мм</param>
+<param name="Видавництво">Белкар-книга</param></offer>
 
-
-
+<offer id="29724" available="true" in_stock="true" selling_type="r" >
+<name>Подорож у казку Белкар-книга Казки. Читання по складах. Промінець</name>
+<vendorCode>9789668816864</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/podorozh-u-kazku-belkar-knyha-kazky-chytannia-po-skladakh-prominets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29724/podorozh_u_kazku_belkar_kniga_kazki_chitannya_po_skladah_prominets.jpg</picture>
+<vendor>Белкар-книга</vendor>
+<description>
+<![CDATA[Подорож у казку. Казки. Читання по складах. Промінець  Ця збірка казок - для наймолодших читачів, які роблять перші кроки в читанні. Книга призначена для вироблення в дітей навичок техніки читання текстів по складах. До збірки ввійшли відомі народні та авторські казки. Читаючи їх, малята навчаться відрізняти добро від зла, здійснювати гарні вчинки - захищати менших, поважати старших.  Для дітей дошкільного та молодшого шкільного віку.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">народні казки</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-7 років</param>
+<param name="Тип">книга</param>
+<param name="Серія">Промінець</param>
+<param name="Кількість сторінок">48</param>
+<param name="Тип паперу">кольоровий, крейдований</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-8816-86-4</param>
+<param name="Формат, розмір">220х168 мм</param>
+<param name="Видавництво">Белкар-книга</param></offer>
 <offer id="29725" available="true" in_stock="true" selling_type="r" >
 <name>Дванадцять місяців Белкар-книга Вірші, казки, оповідання. Промінець</name>
 <vendorCode>9786177403110</vendorCode>
@@ -45959,7 +45915,7 @@
 <vendorCode>9789661694506</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/naiharnisha-mama-belkar-knyha-kazky-prominets-sukhomlynskyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>180</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29729/naygarnisha_mama_belkar_kniga_kazki_prominets_suhomlinskiy.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -45977,7 +45933,29 @@
 <param name="ISBN">978-966-1694-50-6</param>
 <param name="Формат, розмір">220х168 мм</param>
 <param name="Видавництво">Белкар-книга</param></offer>
-
+<offer id="29730" available="true" in_stock="true" selling_type="r" >
+<name>Мишача рада Белкар-книга Українські народні казки. Читання по складах. Промінець</name>
+<vendorCode>9789661694384</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytaiemo-po-skladam/myshacha-rada-belkar-knyha-ukrainski-narodni-kazky-chytannia-po-skladakh-prominets/</url>
+<currencyId>UAH</currencyId>
+<categoryId>141</categoryId>
+<price>180</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/29730/mishacha_rada_belkar_kniga_ukra_nski_narodni_kazki_chitannya_po_skladah_prominets.jpg</picture>
+<vendor>Белкар-книга</vendor>
+<description>
+<![CDATA[Мишача рада. Українські народні казки. Читання по складах. Промінець  Ця збірка казок - для наймолодших читачів, які роблять перші кроки в читанні. Книга призначена для вироблення в дітей навичок техніки читання текстів по складах. До збірки ввійшли відомі українські народні казки. Читаючи їх, малята навчаться відрізняти добро від зла, здійснювати гарні вчинки, бути добрими, справедливими, захищати менших, поважати старших.  Для дітей дошкільного та молодшого шкільного віку.]]></description>
+<quantity_in_stock>99</quantity_in_stock>
+<param name="Автор">народні казки</param>
+<param name="Мова">українська</param>
+<param name="Вік">4-8 років</param>
+<param name="Тип">книга</param>
+<param name="Серія">Промінець</param>
+<param name="Кількість сторінок">48</param>
+<param name="Тип паперу">кольоровий, крейдований</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">978-966-1694-38-4</param>
+<param name="Формат, розмір">220х168 мм</param>
+<param name="Видавництво">Белкар-книга</param></offer>
 <offer id="29731" available="true" in_stock="true" selling_type="r" >
 <name>Малечі про цікаві речі Белкар-книга Промінець</name>
 <vendorCode>9789668816895</vendorCode>
@@ -46146,7 +46124,7 @@
 <vendorCode>9789668816499</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/nezvychaini-pryhody-i-taiemnytsi-belkar-knyha-skarbnychka-shkoliara-kostetskyi/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>240</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29740/nezvichayni_prigodi_i_ta_mnitsi_belkar_kniga_skarbnichka_shkolyara_kostetskiy.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -46169,7 +46147,7 @@
 <vendorCode>9789661694445</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/odynytsia-z-obmanom-belkar-knyha-piatirka-z-khvostykom-super-b-z-frykadelkamy-skarbnychka-shkoliara-nestaiko/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>336</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29741/odinitsya_z_obmanom_belkar_kniga_p_yatirka_z_hvostikom_super_b_z_frikadelkami_skarbnichka_shkolyara_nestayko.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -47107,7 +47085,7 @@
 <vendorCode>9789669462695</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/1-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-pryrodoznavstvo-1-2-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>14</categoryId>
 <price>115</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29859/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_prirodoznavstvo_1_2_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -47129,7 +47107,7 @@
 <vendorCode>1210088</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/atlasy/3-klas-2/nush-atlas-z-konturnymy-kartamy-kartohrafiia-ya-doslidzhuiu-svit-suspilstvo-istoriia-kultura-3-4-klas/</url>
 <currencyId>UAH</currencyId>
-<categoryId>10</categoryId>
+<categoryId>16</categoryId>
 <price>201</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29860/nush_atlas_z_konturnimi_kartami_kartografiya_ya_doslidzhuyu_svit_suspilstvo_istoriya_kultura_3_4_klas.jpg</picture>
 <vendor>Картографія</vendor>
@@ -47153,7 +47131,7 @@
 <vendorCode>9789669462879</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/6-klas-1/atlas-ukrainoznavstvo-5-6-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>47</categoryId>
+<categoryId>56</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29862/atlas_ukra_noznavstvo_5_6_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -47175,7 +47153,7 @@
 <vendorCode>9789669463449</vendorCode>
 <url>https://knigovan.com/serednia-ta-starsha-shkola-nush/atlasy-ta-konturni-karty/7-klas-2/atlas-ukrainoznavstvo-7-8-klas-kartohrafiia/</url>
 <currencyId>UAH</currencyId>
-<categoryId>49</categoryId>
+<categoryId>58</categoryId>
 <price>148</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/29863/atlas_ukra_noznavstvo_7_8_klas_kartografiya.jpg</picture>
 <vendor>Картографія</vendor>
@@ -49788,78 +49766,9 @@
 <param name="Видавництво">Підручники і посібники</param></offer>
 
 
-<offer id="30222" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Оцінювання Основа УСІ діагностувальні роботи Географія. Материки та океани 7 клас Подрушняк, Даушкіна</name>
-<vendorCode>9786170042606</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/nush-otsiniuvannia-osnova-usi-diahnostuvalni-roboty-heohrafiia-materyky-ta-okeany-7-klas-podrushniak-daushkina/</url>
-<currencyId>UAH</currencyId>
-<categoryId>49</categoryId>
-<price>130</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30222/nush_otsinyuvannya_osnova_usi_diagnostuvalni_roboti_geografiya_materiki_ta_okeani_7_klas_podrushnyak_daushkina.jpg</picture>
-<vendor>Основа</vendor>
-<description>
-<![CDATA[Географія. Материки та океани. Усі діагностувальні роботи. 7 клас. КЗП028  Усі діагностувальні роботи з усіх тем курсу «Географія. Материки та океани» в одному посібнику! Посібник підготовлений відповідно до вимог нового Державного стандарту базової загальної середньої освіти, Типової освітньої програми для 5–9-х класів закладів загальної середньої освіти, змісту всіх чинних модельних навчальних програм курсу «Географія» для 7-го класу для закладів загальної середньої освіти (автори: Кобернік С. Г., Коваленко Р. Р. та ін.; Запотоцький С. П., Карпюк Г. І. та ін.), рекомендованих Міністерством освіти і науки України.  У чому переваги посібника:     завдяки виконаним роботам можна швидко й якісно діагностувати та оцінити досягнення кожної дитини з усіх тем курсу; завдання сформульовані таким чином, щоб додатково ознайомити дитину з новою цікавою інформацією; усі роботи розміщені на окремих аркушах зручного формату (за варіантами), мають місце для самооцінювання здобувачів освіти та коментаря вчителя.    Купуйте посібник, що допоможе зекономити час на підготовку до уроків!]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">Л. І. Подрушняк А. В. Даушкіна Л. А. Івченко</param>
-<param name="Мова">українська</param>
-<param name="Вік">7 клас</param>
-<param name="Тип">Зошит для оцінювання учнів</param>
-<param name="Серія">Оцінювання</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, чорно-біла</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170042606</param>
-<param name="Формат, розмір">А-4</param>
-<param name="Видавництво">Основа</param></offer>
-<offer id="30223" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Оцінювання Основа УСІ діагностувальні роботи Зарубіжна література 7 клас Коновалова, Фефілова</name>
-<vendorCode>9786170042477</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/nush-otsiniuvannia-osnova-usi-diahnostuvalni-roboty-zarubizhna-literatura-7-klas-konovalova-fefilova/</url>
-<currencyId>UAH</currencyId>
-<categoryId>49</categoryId>
-<price>150</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30223/nush_otsinyuvannya_osnova_usi_diagnostuvalni_roboti_zarubizhna_literatura_7_klas_konovalova_fefilova.jpg</picture>
-<vendor>Основа</vendor>
-<description>
-<![CDATA[Зарубіжна література. Усі діагностувальні роботи. 7 клас. КЗП026  Посібник містить диференційовані, творчі завдання, діагностувальні роботи для учнів 7-го класу до модельної навчальної програми «Зарубіжна література. 5–9 класи» для закладів загальної середньої освіти (у редакції 2023 року) (автори Ніколенко О. М., Ісаєва О. О., Клименко Ж. В., Мацевко-Бекерська Л. В., Юлдашева Л. П., Рудніцька Н. П., Туряниця В. Г., Тіхоненко С. О., Вітко М. І., Джангобекова Т. А.). Завдання дібрано для всіх видів оцінювання, зокрема: бліцопитування (теоретичний матеріал і матеріали на знання тексту); поточні діагностувальні роботи; комбіновані діагностувальні роботи (тестування, різнорівневі практичні завдання). Роботи розміщено на окремих аркушах (за варіантами), наприкінці яких відведено місце для самооцінювання здобувачів освіти й коментаря вчителя.    Для вчителів зарубіжної літератури, учнів 7-х класів Нової української школи.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">М. В. Коновалова Г. Є. Фефілова</param>
-<param name="Мова">українська</param>
-<param name="Вік">7 клас</param>
-<param name="Тип">Зошит для оцінювання учнів</param>
-<param name="Серія">Оцінювання</param>
-<param name="Кількість сторінок">80</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, чорно-біла</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170042477</param>
-<param name="Формат, розмір">А-4</param>
-<param name="Видавництво">Основа</param></offer>
-<offer id="30224" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Оцінювання Основа УСІ діагностувальні роботи Алгебра. Геометрія 7 клас Старова</name>
-<vendorCode>9786170042514</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/nush-otsiniuvannia-osnova-usi-diahnostuvalni-roboty-alhebra-heometriia-7-klas-starova/</url>
-<currencyId>UAH</currencyId>
-<categoryId>49</categoryId>
-<price>150</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30224/nush_otsinyuvannya_osnova_usi_diagnostuvalni_roboti_algebra_geometriya_7_klas_starova.jpg</picture>
-<vendor>Основа</vendor>
-<description>
-<![CDATA[Алгебра. Геометрія. Усі діагностувальні роботи. 7 клас. КЗП024  Посібник містить систему завдань, призначених для оцінювання навчальних досягнень учнів 7-го класу з усіх тем курсу відповідно до вимог нового Державного стандарту базової загальної середньої освіти, Типової освітньої програми для 5–9-х класів закладів загальної середньої освіти (наказ МОН від 19.02.2021 № 235), змісту всіх чинних модельних навчальних програм «Алгебра. 7–9 класи», «Геометрія. 7–9 класи», «Математика. 7–9 класи» (автори: Бурда М. І. та ін.; Василишин М. С. та ін.; Істер О. С.; Мерзляк А. Г. та ін., Панченко С. Ю.) для закладів загальної середньої освіти, рекомендованих Міністерством освіти і науки України (наказ МОН від 12.07.2021 № 795). Пропоновані завдання дібрано для всіх видів оцінювання з математики (алгебри й геометрії), зокрема: бліцоцінювання, поточних комбінованих, тестових, підсумкових діагностувальних робіт. Усі роботи розміщені на окремих аркушах зручного формату (за варіантами), наприкінці яких відведено місце для самооцінювання здобувачів освіти та коментаря вчителя.    Для вчителів математики (алгебри й геометрії), учнів 7-х класів Нової української школи.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">О. О. Старова</param>
-<param name="Мова">українська</param>
-<param name="Вік">7 клас</param>
-<param name="Тип">Зошит для оцінювання учнів</param>
-<param name="Серія">Оцінювання</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, чорно-біла</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170042514</param>
-<param name="Формат, розмір">А-4</param>
-<param name="Видавництво">Основа</param></offer>
+
+
+
 
 
 
@@ -50465,30 +50374,7 @@
 <param name="Формат, розмір">84х108/16</param>
 <param name="Видавництво">Літера</param></offer>
 
-<offer id="30273" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Оцінювання Основа УСІ діагностувальні роботи Українська література 7 клас Куцінко</name>
-<vendorCode>9786170042651</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/nush-otsiniuvannia-osnova-usi-diahnostuvalni-roboty-ukrainska-literatura-7-klas-kutsinko/</url>
-<currencyId>UAH</currencyId>
-<categoryId>49</categoryId>
-<price>150</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30273/nush_otsinyuvannya_osnova_usi_diagnostuvalni_roboti_ukra_nska_literatura_7_klas_kutsinko.jpg</picture>
-<vendor>Основа</vendor>
-<description>
-<![CDATA[Українська література. Усі діагностувальні роботи. 7 клас КЗП027  У виданні наведено систему різнорівневих завдань, призначених для оцінювання навчальних досягнень учнів 7-го класу з української літератури відповідно до Державного стандарту базової загальної середньої освіти та модельних навчальних програм «Українська література. 7—9 класи» для закладів загальної середньої освіти (автори: Заболотний О. В., Слоньовська О. В., Ярмульська І. В.), рекомендованої Міністерством освіти і науки України» (наказ Міністерства освіти і науки України від 01 грудня 2023 року No 1466) та «Українська література. 7—9 класи» для закладів загальної середньої освіти (автори: Яценко Т. О., Пахаренко В. І., Слижук О. А., Тригуб І. А.), рекомендованої Міністерством освіти і науки України» (наказ Міністерства освіти і науки України від 24.07.2023 No 883). Посібник містить диференційовані, творчі завдання, діагностувальні, комбіновані діагностувальні роботи (тестування, різнорівневі практичні завдання) для учнів 7-го класу з усіх тем курсу української літератури. Усі роботи розміщено на окремих аркушах (за варіантами), наприкінці діагностувальних робіт відведено місце для самооцінювання здобувачів освіти та коментаря вчителя.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
-<param name="Автор">О. Г. Куцінко</param>
-<param name="Мова">українська</param>
-<param name="Вік">7 клас</param>
-<param name="Тип">Зошит для оцінювання учнів</param>
-<param name="Серія">Оцінювання</param>
-<param name="Кількість сторінок">80</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, чорно-біла</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170042651</param>
-<param name="Формат, розмір">А-4</param>
-<param name="Видавництво">Основа</param></offer>
+
 
 
 <offer id="30276" available="true" in_stock="true" selling_type="r" >
@@ -51197,8 +51083,8 @@
 
 
 <offer id="30368" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностика на відмінно Весна Шпаргалка з німецької мови 1-4 клас Початкова школа Зебницька</name>
-<vendorCode>978-617-686-725-8</vendorCode>
+<name>НУШ Діагностика на відмінно Весна Шпаргалка з німецької мови 1-4 клас початкова школа, Зебницька</name>
+<vendorCode>9786176867258</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-nimetskoi-movy-1-4-klas-pochatkova-shkola-zebnytska/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
@@ -51209,21 +51095,22 @@
 <![CDATA[Діагностика на відмінно. Шпаргалка з німецької мови. 1-4 клас. Початкова школа. НУШ  Видання складено відповідно до програми Нової української школи з німецької мови для учнів 1–4 класів загальноосвітніх навчальних закладів. Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, усі види розбору, дозволяє працювати, як на уроці, так і вдома. Зручно працювати разом з візуальним словником з німецької мови.     Посібник призначений для учнів і вчителів початкової школи.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Зебницька О. О.</param>
+<param name="Предмет">Німецька мова</param>
 <param name="Мова">українська, німецька</param>
 <param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник</param>
+<param name="Тип">Посібник для учня</param>
 <param name="Серія">Діагностика на відмінно</param>
 <param name="Кількість сторінок">32</param>
-<param name="Рік видання">2023</param>
+<param name="Рік видання">2025</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-725-8</param>
-<param name="Формат, розмір">150х205 мм</param>
+<param name="Формат, розмір">140х210 мм</param>
 <param name="Видавництво">Весна</param></offer>
 <offer id="30369" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Діагностика на відмінно Весна Шпаргалка з польської мови 1-4 клас Початкова школа Копко</name>
-<vendorCode>978-617-686-726-5</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-polskoi-movy-1-4-klas-pochatkova-shkola-kopko/</url>
+<name>НУШ Діагностика на відмінно Весна Шпаргалка з польської мови 1-4 клас початкова школа, Копко</name>
+<vendorCode>9786176867265</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/nush-diahnostyka-na-vidminno-vesna-shparhalka-z-polskoi-movy-1-4-klas-pochatkova-shkola-kopko/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>70</price>
@@ -51233,16 +51120,17 @@
 <![CDATA[Діагностика на відмінно. Шпаргалка з польської мови. 1-4 клас. Початкова школа. НУШ  Видання складено відповідно до програми Нової української школи з польської мови для учнів 1–4 класів загальноосвітніх навчальних закладів. Навчальний посібник містить найважливіші правила й визначення, стислі пояснення з предмета, усі види розбору, дозволяє працювати на уроці та вдома.    Посібник призначений для учнів і вчителів початкової школи.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Копко М. С.</param>
+<param name="Предмет">Польська мова</param>
 <param name="Мова">українська, польська</param>
 <param name="Вік">1-4 класи</param>
-<param name="Тип">Посібник</param>
+<param name="Тип">Посібник для учня</param>
 <param name="Серія">Діагностика на відмінно</param>
 <param name="Кількість сторінок">32</param>
 <param name="Рік видання">2023</param>
 <param name="Тип паперу">офсет, кольорова</param>
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-726-5</param>
-<param name="Формат, розмір">150х205 мм</param>
+<param name="Формат, розмір">140х210 мм</param>
 <param name="Видавництво">Весна</param></offer>
 
 <offer id="30371" available="true" in_stock="true" selling_type="r" >
@@ -56558,98 +56446,10 @@
 
 
 
-<offer id="30990" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА Розвиваємо навички письма. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443750</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-rozvyvaiemo-navychky-pysma-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30990/kaligrafichniy_trenazher_ula_rozviva_mo_navichki_pisma_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Розвиваємо навички письма  Це видання створене, щоб допомогти дитині розвинути навички письма. У книзі подано пунктиром різні лінії, малюнки, фігури й візерунки, а також підібрано цікаві ігрові завдання з наліпками, що сприятимуть закріпленню вивченого матеріалу. Зошит допоможе покращити якість почерку, потренувати пам’ять та увагу, розвинути уяву та мислення, адже на його сторінках дитина буде одночасно писати обома руками, штрихувати, проходити лабіринти, доповнювати логічні послідовності, шукати відмінності й розфарбовувати.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-375-0</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="30991" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА  Вправи для гарного почерку. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443743</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-vpravy-dlia-harnoho-pocherku-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30991/kaligrafichniy_trenazher_ula_vpravi_dlya_garnogo_pocherku_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Вправи для гарного почерку  Це видання створене, щоб допомогти дитині відпрацювати навички гарного письма. У книзі є сторінки в косу лінію, клітинку й лінію, на яких подано пунктиром різні лінії, фігури й візерунки, а також підібрано цікаві ігрові завдання з наліпками, що сприятимуть закріпленню вивченого матеріалу. Зошит допоможе покращити якість почерку, потренувати пам’ять та увагу, розвинути уяву та мислення, адже на його сторінках дитина буде одночасно писати обома руками, домальовувати малюнки, проходити лабіринти, шукати відмінності й розфарбовувати.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-374-3</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="30992" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА Пишемо цифри й обчислюємо. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443736</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-tsyfry-y-obchysliuiemo-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30992/kaligrafichniy_trenazher_ula_pishemo_tsifri_y_obchislyu_mo_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Пишемо цифри й обчислюємо  Це видання створене, щоб допомогти дитині навчитися писати цифри, співвідносити їх із певною кількістю та потренуватися обчислювати вирази. У книзі подано пунктиром елементи цифр, цифри й математичні знаки, а також підібрано тематичні ігрові завдання з наліпками, що сприятимуть закріпленню матеріалу. Зошит допоможе розвинути дрібну моторику, уяву та мислення, потренувати пам’ять та увагу, адже на його сторінках дитина буде обчислювати вирази, працювати з нерівностями та складати їх самостійно за малюнками, малювати фігури та розфарбовувати.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-373-6</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
-<offer id="30993" available="true" in_stock="true" selling_type="r" >
-<name>Каліграфічний тренажер УЛА Пишемо букви й слова. Прописи. Завдання. Наліпки</name>
-<vendorCode>9786175443729</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/kalihrafichnyi-trenazher-ula-pyshemo-bukvy-y-slova-propysy-zavdannia-nalipky/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>46</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/30993/kaligrafichniy_trenazher_ula_pishemo_bukvi_y_slova_propisi_zavdannya_nalipki.jpg</picture>
-<vendor>УЛА</vendor>
-<description>
-<![CDATA[Каліграфічний тренажер — Пишемо букви й слова  Це видання створене, щоб допомогти дитині навчитися чи відпрацювати вміння писати друковані літери. У книзі подано пунктиром елементи букв, букви й прості слова по клітинках і лініях, а також підібрано тематичні ігрові завдання з наліпками, що сприятимуть закріпленню вивченого матеріалу. Зошит допоможе розвинути дрібну моторику, уяву й мислення, потренувати пам’ять та увагу, адже на його сторінках дитина буде шукати букви, поєднувати їх у слова, розфарбовувати елементи й наводити малюнки по пунктиру.    Видання призначене для дітей старшого дошкільного й молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
-<param name="Мова">українська</param>
-<param name="Вік">старший дошкільний, молодший шкільний</param>
-<param name="Тип">Посiбник для дітей</param>
-<param name="Серія">Каліграфічний тренажер</param>
-<param name="Кількість сторінок">32</param>
-<param name="Рік видання">2024</param>
-<param name="Тип паперу">офсет, кольорова</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">978-617-544-372-9</param>
-<param name="Формат, розмір">165×230 мм</param>
-<param name="Видавництво">Ула</param></offer>
+
+
+
+
 <offer id="30994" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Літній тренажер УЛА Українська мова. Я йду в 5 клас Царенко, Будянська</name>
 <vendorCode>9786175444146</vendorCode>
@@ -57493,7 +57293,7 @@
 <vendorCode>9786177403493</vendorCode>
 <url>https://knigovan.com/khudozhnia-literatura-ta-entsyklopedii/khudozhnia-literatura/zbirka-virshykiv-opovidan/opovidky-z-babusynykh-klubochkiv-belkar-knyha-svit-kazky-n-trishch/</url>
 <currencyId>UAH</currencyId>
-<categoryId>138</categoryId>
+<categoryId>141</categoryId>
 <price>380</price>
 <picture>https://knigovan.com/image/catalog/unixml/54/31109/opovidki_z_babusinih_klubochkiv_belkar_kniga_svit_kazki_n_trishch.jpg</picture>
 <vendor>Белкар-книга</vendor>
@@ -61513,7 +61313,30 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-8370-67-1</param>
 <param name="Видавництво">Генеза</param></offer>
-
+<offer id="31542" available="true" in_stock="true" selling_type="r" >
+<name>Хрестоматія для читання. Твори для дітей Основа для дітей 3-6 років</name>
+<vendorCode>9786170043726</vendorCode>
+<url>https://knigovan.com/doshkilne-navchannia-nush/navchannia-hramoty-matematyka/chytannia/khrestomatiia-dlia-chytannia-tvory-dlia-ditei-osnova-dlia-ditei-3-6-rokiv/</url>
+<currencyId>UAH</currencyId>
+<categoryId>139</categoryId>
+<price>290</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/31542/hrestomatiya_dlya_chitannya_tvori_dlya_ditey_osnova_dlya_ditey_3_6_rokiv.jpg</picture>
+<vendor>Основа</vendor>
+<description>
+<![CDATA[Хрестоматія для читання. Твори для дітей. Хрестоматію для читання дітям створено відповідно до чинних програм. У книжці зібрано найкращі зразки дитячої художньої літератури, які подано з урахуванням можливостей і перспективного розвитку дошкільників. Видання містить цікаві та доступні твори, спрямовані на забезпечення загального мовленнєвого розвитку дошкільників і формування в них інтересу до художньої літератури. Вихователі знайдуть у хрестоматії якісний матеріал для змістовних занять, батьки — для плідного спілкування з дитиною, малюки — корисну й цікаву розвагу.    Для дітей від 3 до 6 років та вихователів закладів дошкільної освіти.]]></description>
+<quantity_in_stock>1</quantity_in_stock>
+<param name="Автор">А. С. Васильцова В. А. Єфіменко</param>
+<param name="Мова">українська</param>
+<param name="Вік">3-6 років</param>
+<param name="Тип">Хрестоматія</param>
+<param name="Серія">ЗДО. Вихователю</param>
+<param name="Кількість сторінок">208</param>
+<param name="Рік видання">2025</param>
+<param name="Тип паперу">офсет, чорно-біла</param>
+<param name="Тип обкладинки">тверда</param>
+<param name="ISBN">9786170043726</param>
+<param name="Формат, розмір">А-5</param>
+<param name="Видавництво">Основа</param></offer>
 <offer id="31543" available="true" in_stock="true" selling_type="r" >
 <name>Моя перша читанка. Крок 2. Основа Кулаченко</name>
 <vendorCode>9786170043481</vendorCode>
@@ -68909,78 +68732,9 @@
 <param name="ISBN">9786170999498</param>
 <param name="Формат, розмір">165х210 мм</param>
 <param name="Видавництво">Ранок</param></offer>
-<offer id="31975" available="true" in_stock="true" selling_type="r" >
-<name>Стартуємо разом. Логічні вправи: зошит для дітей 5-7 років Крок до НУШ Ранок (Ващенко О.Л.)</name>
-<vendorCode>9786170959249</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-lohichni-vpravy-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>75</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31975/startu_mo_razom_logichni_vpravi_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Стартуємо разом. Логічні вправи: зошит для дітей 5-7 років Крок до НУШ  Посібник призначений для роботи з дітьми 5–7 років, які збираються йти до школи, та може використовуватися як додатковий зошит у 1 класі. У ньому пропонуються логічні завдання на ознайомлення з поняттями «ліворуч», «праворуч», «над», «у», «біля», «спільне», «відмінне», «однакове», «пара», «порядок дій» тощо, вправи на порівняння, добір, лічбу. Також зошит містить загадки, графічні вправи, завдання на малювання, домальовування, розмальовування та штрихування. На сторінках посібника розміщено QR­коди, за допомогою яких можна швидко перейти до додаткового матеріалу у вигляді презентацій та аудіозаписів.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
-<param name="Автор">Ващенко О.Л.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">Зошит-посібник</param>
-<param name="Серія">Стартуємо разом</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2025</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170959249</param>
-<param name="Формат, розмір">165х235 мм</param>
-<param name="Видавництво">Ранок</param></offer>
-<offer id="31976" available="true" in_stock="true" selling_type="r" >
-<name>Стартуємо разом. Усна лічба: зошит для дітей 5-7 років Крок до НУШ Ранок (Ващенко О.Л.)</name>
-<vendorCode>9786170959256</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-usna-lichba-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>75</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31976/startu_mo_razom_usna_lichba_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Стартуємо разом. Усна лічба: зошит для дітей 5-7 років Крок до НУШ  Посібник призначений для роботи з дітьми 5-7 років, які збираються йти до школи, та може використовуватися як додатковий зошит у 1 класі. У ньому пропонуються завдання на ознайомлення з цифрами від 0 до 9, обчислення виразів, складання та розв’язування задач, порівняння чисел, кількості зображених предметів, логічні вправи. Також посібник містить вірші про цифри, віршовані задачі. Крім того, дітям пропонується малювати по клітинках, учитися писати цифри та математичні знаки, малювати, домальовувати й розфарбовувати предмети. На сторінках посібника розміщено QR-коди, за допомогою яких можна швидко перейти до додаткового матеріалу у вигляді презентацій та аудіозаписів.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
-<param name="Автор">Ващенко О.Л.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">Зошит-посібник</param>
-<param name="Серія">Стартуємо разом</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2025</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170959256</param>
-<param name="Формат, розмір">165х235 мм</param>
-<param name="Видавництво">Ранок</param></offer>
-<offer id="31977" available="true" in_stock="true" selling_type="r" >
-<name>Стартуємо разом. Букви, звуки та склади: зошит для дітей 5-7 років Крок до НУШ Ранок (Ващенко О.Л.)</name>
-<vendorCode>9786170959195</vendorCode>
-<url>https://knigovan.com/doshkilne-navchannia-nush/zoshyty-trenazhery/vid-5-rokiv/startuiemo-razom-bukvy-zvuky-ta-sklady-zoshyt-dlia-ditei-5-7-rokiv-krok-do-nush-ranok-vashchenko-o-l/</url>
-<currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
-<price>75</price>
-<picture>https://knigovan.com/image/catalog/unixml/54/31977/startu_mo_razom_bukvi_zvuki_ta_skladi_zoshit_dlya_ditey_5_7_rokiv_krok_do_nush_ranok_vashchenko_o_l.jpg</picture>
-<vendor>Ранок</vendor>
-<description>
-<![CDATA[Стартуємо разом. Букви, звуки та склади: зошит для дітей 5–7 років Крок до НУШ  Посібник призначений для роботи з дітьми 5–7 років, які збираються йти до школи, та може використовуватися як додатковий зошит у 1 класі. У ньому пропонуються завдання на ознайомлення зі звуками та буквами української абетки, опрацювання звукових схем, поділу слів на склади, визначення наголосу тощо. На сторінках зошита діти навчаться складати речення за схемами та малюнками, поєднувати звуки в склади, а склади – у слова, робити звуковий аналіз слів, розрізняти звуки. Посібник також містить скоромовки, чистомовки, загадки, вірші про букви. Крім того, дошкільнятам пропонується штрихувати, наводити, домальовувати елементи букв, «заховані» в зображеннях предметів і тварин, тобто готувати руку до написання букв. На сторінках посібника розміщено QR-коди, за допомогою яких можна швидко перейти до додаткового матеріалу у вигляді презентацій та аудіозаписів.]]></description>
-<quantity_in_stock>20</quantity_in_stock>
-<param name="Автор">Ващенко О.Л.</param>
-<param name="Мова">українська</param>
-<param name="Вік">5-7 рокiв</param>
-<param name="Тип">Зошит-посібник</param>
-<param name="Серія">Стартуємо разом</param>
-<param name="Кількість сторінок">64</param>
-<param name="Рік видання">2025</param>
-<param name="Тип паперу">офсет, двоколірна</param>
-<param name="Тип обкладинки">м&apos;яка</param>
-<param name="ISBN">9786170959195</param>
-<param name="Формат, розмір">165х235 мм</param>
-<param name="Видавництво">Ранок</param></offer>
+
+
+
 
 
 
@@ -70499,7 +70253,7 @@
 <vendor>Генеза</vendor>
 <description>
 <![CDATA[КОМПЛЕКТ: НУШ Математика 6 клас Самостійні та діагностичні роботи + Вправи, тематичні контрольні роботи, експрес-контроль  1. Математика, 6 клас, Самостійні та діагностичні роботи. Навчальний посібник (2023) НУШ Істер О. С.  Посібник містить добірку самостійних, тематичних діагностичних (контрольних), семестрових та підсумкової письмових робіт для перевірки й оцінювання результатів навчання, зміст яких відповідає модельній навчальній програмі «Математика. 5–6 класи» (автор – О.С. Істер) та критеріям оцінювання з математики. Семестрові роботи подано у 2-х варіантах, усі інші роботи – у 4-х однотипних варіантах. У передмові надано роз’яснення щодо формату робіт, типів включених до них тестових завдань та рівнів їхньої складності, а також запропоновано методичні рекомендації щодо проведення, перевірки та оцінювання робіт.    Призначено для учнів 6-х класів НУШ, вчителів математики ЗЗСО та методистів ІППО.   2. НУШ Математика. 6 клас. Вправи, самостійні роботи, діагностичні роботи, експрес-контроль.  У посібнику запропоновано повну добірку матеріалів з математики для 6-го класу відповідно до модельної навчальної програми «Математика. 5-6 класи» (автор О. С. Істер): вправи, різнорівневі самостійні роботи, діагностичні роботи, завдання для проведення диференційованого експрес-контролю знань і підсумкова контрольна робота.    Призначено для учнів 6-х класів НУШ, учителів та методистів математики.]]></description>
-<quantity_in_stock>99</quantity_in_stock>
+<quantity_in_stock>98</quantity_in_stock>
 <param name="Автор">Істер О. С.</param>
 <param name="Мова">українська</param>
 <param name="Вік">6 клас</param>
@@ -87195,7 +86949,7 @@
 <vendorCode>9786170044488</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/dodatkova-literatura-1-4-klas/chytanka-osnova-stezhkamy-chytannia-1-klas-iuliia-bardakova/</url>
 <currencyId>UAH</currencyId>
-<categoryId>8</categoryId>
+<categoryId>141</categoryId>
 <price>290</price>
 <picture>https://knigovan.com/image/catalog/products/33514/chitanka-osnova-stezhkami-chitannya-1-klas-yul-ya-bardakova-1.jpg</picture>
 <vendor>Основа</vendor>
@@ -90426,7 +90180,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Мія спілкується. Перші діалоги. Серія: Матусина бібліотечка. «Мія спілкується. Перші діалоги» – книжка для малюків четвертого року життя. Цю збірку створено, щоб допомогти батькам на початковому етапі розвитку мовлення дитини. Чудово ілюстровані тексти, створені у формі діалогів, навчать малюка спілкуватися та взаємодіяти із найближчим оточенням. Що ви знайдете в книжці? Коротенькі, легкі для сприймання тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення, сприятимуть розвитку мовленнєвої уваги й пам’яті, формуванню первинних комунікативних навичок та уявлення про навколишній світ, отже, – розвитку дитячої особистості. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Автор">Наталія Бірченко</param>
 <param name="Мова">українська</param>
 <param name="Вік">3-4 роки</param>
@@ -90450,7 +90204,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Мія складає. Перші речення 2+. Серія: Матусина бібліотечка. «Мія складає перші речення» — книжка для малюків третього року життя. Цю збірку створено, щоб допомогти батькам на початковому етапі розвитку мовлення дитини. Чудово ілюстровані тексти навчать малюка наслідувати й складати перші речення, спілкуватися та взаємодіяти із найближчим оточенням. Що ви знайдете в книжці? Коротенькі, легкі для сприймання тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення, сприятимуть розвитку мовленнєвої уваги й пам’яті, формуванню первинних комунікативних навичок та уявлення про навколишній світ, отже — розвитку дитячої особистості. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Автор">Наталія Бірченко</param>
 <param name="Мова">українська</param>
 <param name="Вік">2-3 роки</param>
@@ -90474,7 +90228,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Мія вимовляє Перші слова 1+. Серія: Матусина бібліотечка. «Мія вимовляє перші слова» — книжка для малюків другого року життя. Цю збірку створено, щоб допомогти батькам на початковому етапі розвитку мовлення дитини. Чудово ілюстровані тексти навчать малюка наслідувати перші слова й навіть спілкуватися та взаємодіяти із найближчим оточенням, перетворюючи розвиток на веселу гру. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше! Що ви знайдете в книжці? Коротенькі, легкі для сприймання тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення, сприятимуть розвитку мовленнєвої уваги й пам’яті, формуванню первинних комунікативних навичок та уявлення про навколишній світ, отже — розвитку дитячої особистості. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Автор">Наталія Бірченко</param>
 <param name="Мова">українська</param>
 <param name="Вік">1-3 роки</param>
@@ -90498,7 +90252,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Мія вимовляє Перші звуки 0+. Серія: Матусина бібліотечка. «Мія вимовляє перші звуки» — книжка для малюків з перших місяців життя! Цю збірку римованих звуконаслідувань створено, щоб допомогти батькам на першому етапі розвитку мовлення дитини. Легкі, короткі примовки навчать малюка наслідувати звуки живої природи і предметів, перетворюючи розвиток на веселу гру. Яскраві ілюстрації для зацікавлення дитини спільним читанням змалку. Головна мета книжки — стимулювати розвиток мовлення, артикуляції, слухового сприйняття та уваги малюка. Ця книжка подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!  Що ви знайдете в книжці?  Легкі для запам’ятовування римовані тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення. Звуки живої природи та предметів з оточення дитини: «Няв-няв», «Біп-біп», «Гав-гав» — для формування навичок звуконаслідування. Яскраві ілюстрації для зацікавлення дитини спільним читанням змалку.  Головна мета книжки — стимулювати розвиток мовлення, артикуляції, слухового сприйняття та уваги малюка. Ця книжка подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше! ]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Автор">Наталія Бірченко</param>
 <param name="Мова">українська</param>
 <param name="Вік">0-2 роки</param>
@@ -90522,7 +90276,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Комплект із 4 книг Матусина бібліотечка, тверда обкладинка     1. Мія вимовляє Перші звуки 0+  «Мія вимовляє перші звуки» — книжка для малюків з перших місяців життя! Цю збірку римованих звуконаслідувань створено, щоб допомогти батькам на першому етапі розвитку мовлення дитини. Легкі, короткі примовки навчать малюка наслідувати звуки живої природи і предметів, перетворюючи розвиток на веселу гру. Яскраві ілюстрації для зацікавлення дитини спільним читанням змалку. Головна мета книжки — стимулювати розвиток мовлення, артикуляції, слухового сприйняття та уваги малюка. Ця книжка подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!  Що ви знайдете в книжці?  Легкі для запам’ятовування римовані тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення. Звуки живої природи та предметів з оточення дитини: «Няв-няв», «Біп-біп», «Гав-гав» — для формування навичок звуконаслідування. Яскраві ілюстрації для зацікавлення дитини спільним читанням змалку.  Головна мета книжки — стимулювати розвиток мовлення, артикуляції, слухового сприйняття та уваги малюка. Ця книжка подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!   2. Мія вимовляє Перші слова 1+  «Мія вимовляє перші слова» — книжка для малюків другого року життя. Цю збірку створено, щоб допомогти батькам на початковому етапі розвитку мовлення дитини. Чудово ілюстровані тексти навчать малюка наслідувати перші слова й навіть спілкуватися та взаємодіяти із найближчим оточенням, перетворюючи розвиток на веселу гру. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше! Що ви знайдете в книжці? Коротенькі, легкі для сприймання тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення, сприятимуть розвитку мовленнєвої уваги й пам’яті, формуванню первинних комунікативних навичок та уявлення про навколишній світ, отже — розвитку дитячої особистості. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!  3. Мія складає Перші речення 2+  «Мія складає перші речення» — книжка для малюків третього року життя. Цю збірку створено, щоб допомогти батькам на початковому етапі розвитку мовлення дитини. Чудово ілюстровані тексти навчать малюка наслідувати й складати перші речення, спілкуватися та взаємодіяти із найближчим оточенням. Що ви знайдете в книжці? Коротенькі, легкі для сприймання тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення, сприятимуть розвитку мовленнєвої уваги й пам’яті, формуванню первинних комунікативних навичок та уявлення про навколишній світ, отже — розвитку дитячої особистості. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!  4. Мія спілкується. Перші діалоги 3+  «Мія спілкується. Перші діалоги» – книжка для малюків четвертого року життя. Цю збірку створено, щоб допомогти батькам на початковому етапі розвитку мовлення дитини. Чудово ілюстровані тексти, створені у формі діалогів, навчать малюка спілкуватися та взаємодіяти із найближчим оточенням. Що ви знайдете в книжці? Коротенькі, легкі для сприймання тексти, які допоможуть вашій дитині зробити перші кроки до опанування мовлення, сприятимуть розвитку мовленнєвої уваги й пам’яті, формуванню первинних комунікативних навичок та уявлення про навколишній світ, отже, – розвитку дитячої особистості. Яскраві ілюстрації для зацікавлення малюка спільним читанням. Книжку можна брати із собою всюди! Це видання подарує чудові миті спільного читання, гри та спілкування. Нехай їх буде якнайбільше!]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Автор">Наталія Бірченко</param>
 <param name="Мова">українська</param>
 <param name="Вік">0-4 років</param>
@@ -90546,7 +90300,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[Ігри на щодень. Чим розважити дитину 2-6 років. Серія: Для турботливих батьків (мʼяка обкладинка) «Пограй зі мною!» — ці слова ви, безумовно, чуєте від своєї дитини щодня. А часу вигадати щось цікаве немає. Ця книжка про елементарні ігри для дитини і з дитиною. Для них вам не потрібні спеціальні іграшки чи довга підготовча робота. Усе необхідне маєте попідруч — ложка, рушник, коробка, пляшка, ґудзик чи аркуш паперу. Додайте трішки вашої фантазії, часу, залученості, гарного настрою — і цікаві розвивальні розваги готові. Наведені ігри надзвичайно легко організувати, коли ви зайняті на кухні чи йдете з дитиною у справах, їдете у транспорті чи чекаєте в черзі. Будь-де! Відкладіть телефон. Подивіться на світ очима вашої дитини. Візьміть підручний предмет або задумайте слово — гра починається! Авторка книги — Людмила Туріщева, кандидатка психологічних наук, психологиня-практик. Має понад 100 наукових робіт і великий практичний досвід роботи з дітьми дошкільного та шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>20</quantity_in_stock>
 <param name="Автор">Туріщева Л.В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2-6 років</param>
@@ -90580,4 +90334,219 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-617-686-827-9</param>
 <param name="Формат, розмір">165х235 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33765" available="true" in_stock="true" selling_type="r" >
+<name>Мінішпаргалка Весна Фізика 10-11 клас, Кирик</name>
+<vendorCode>9786176868606</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/dovidnyky-1/minishparhalka-vesna-fizyka-10-11-klas-kyryk/</url>
+<currencyId>UAH</currencyId>
+<categoryId>73</categoryId>
+<price>35</price>
+<picture>https://knigovan.com/image/catalog/products/33765/m-n-shpargalka-vesna-f-zika-7-9-klas-kirik-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Мінішпаргалка. Фізика 10-11 класи Мінішпаргалка «Фізика. 10–11 класи» – компактний довідковий матеріал з основними формулами, законами та фізичними величинами шкільного курсу фізики. Інформацію систематизовано у зручних таблицях: наведено формули, пояснення позначень фізичних величин та відповідні одиниці вимірювання. Такий формат допомагає швидко знаходити потрібні формули та повторювати навчальний матеріал. У мінішпаргалці розглянуто такі теми:   Молекулярна фізика: кількість речовини, молярна маса, середня квадратична швидкість, основне рівняння молекулярно-кінетичної теорії.  Основи термодинаміки: внутрішня енергія, рівняння стану ідеального газу, газові закони, кількість теплоти, перший закон термодинаміки.  Електричний струм: потужність струму, закон Джоуля — Ленца, закон Ома, електрорушійна сила.  Магнітне поле: сила Ампера, сила Лоренца, магнітний потік, магнітна індукція, електромагнітна індукція.  Електромагнітні коливання і хвилі: гармонічні коливання, змінний струм, формула Томсона, трансформатор.  Геометрична оптика: закони відбивання та заломлення світла, показники заломлення.  Посібник стане у пригоді учням 10–11 класів під час вивчення фізики, виконання завдань, підготовки до контрольних робіт і повторення основних формул.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Кирик Л. А.</param>
+<param name="Мова">українська</param>
+<param name="Вік">10-11 класи</param>
+<param name="Тип">Шпаргалка</param>
+<param name="Серія">Схеми і таблиці</param>
+<param name="Кількість сторінок">19</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-860-6</param>
+<param name="Формат, розмір">110x148 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33766" available="true" in_stock="true" selling_type="r" >
+<name>Мінішпаргалка Весна Геометрія 10-11 клас, Селютін</name>
+<vendorCode>9786176868347</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/dovidnyky-1/minishparhalka-vesna-heometriia-10-11-klas-seliutin/</url>
+<currencyId>UAH</currencyId>
+<categoryId>73</categoryId>
+<price>35</price>
+<picture>https://knigovan.com/image/catalog/products/33766/m-n-shpargalka-vesna-geometr-ya-7-9-klas-selyut-n-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Мінішпаргалка. Геометрія 10-11 клас – основні формули, властивості та теореми Мінішпаргалка — компактний навчально-довідковий посібник, у якому систематизовано основні поняття, властивості та теореми зі шкільного курсу геометрії для 10–11 класів. Видання охоплює найважливіші теми стереометрії. Теоретичний матеріал представлено у вигляді стислих визначень, математичних формул, наочних схем і геометричних рисунків. Такий формат дає змогу швидко знаходити необхідну інформацію без тривалого пошуку в підручнику. Основні теми мінішпаргалки  Основні поняття та аксіоми стереометрії. Наслідки з основних аксіом стереометрії. Способи задання площини. Взаємне розміщення прямих і площин у просторі. Паралельність прямих і площин. Ознаки паралельності та теореми про перетин площин. Властивості похилих та їхніх проєкцій. Теорема про три перпендикуляри. Кут між прямою і площиною. Двогранний кут і перпендикулярність площин. Декартові координати у просторі. Відстань між точками та координати середини відрізка. Вектори у просторі та операції над векторами.  Посібник зручно використовувати під час уроків геометрії, виконання домашніх завдань, підготовки до самостійних і контрольних робіт, а також для систематизації та повторення вивченого матеріалу.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Селютін Д. Д.</param>
+<param name="Мова">українська</param>
+<param name="Вік">10-11 класи</param>
+<param name="Тип">Шпаргалка</param>
+<param name="Серія">Схеми і таблиці</param>
+<param name="Кількість сторінок">18</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-834-7</param>
+<param name="Формат, розмір">110х147 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33767" available="true" in_stock="true" selling_type="r" >
+<name>Мінішпаргалка Весна Історія України. Історично-культурні пам’ятки 6-11 класи, Скирда, Селегєєв</name>
+<vendorCode>9786176868576</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/minishparhalka-vesna-istoriia-ukrainy-istorychno-kulturni-pamiatky-6-11-klasy-skyrda-selehieiev/</url>
+<currencyId>UAH</currencyId>
+<categoryId>33</categoryId>
+<price>35</price>
+<picture>https://knigovan.com/image/catalog/products/33767/m-n-shpargalka-vesna-ukra-nska-mova-s-ntaks-s-5-11-klas-molochko-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Мінішпаргалка. Історія України. Історично-культурні пам’ятки для 6-11 класів Мінішпаргалка — компактний ілюстрований посібник для учнів 6–11 класів, призначений для вивчення та повторення найважливіших пам’яток історії, архітектури й мистецтва України. Матеріал систематизовано у вигляді тематичних карток із фотографіями пам’яток, стислими описами та опорними асоціаціями. Зручний формат подання інформації полегшує запам’ятовування назв об’єктів, періодів їх створення, місць розташування, мистецьких стилів і характерних ознак. Основні тематичні розділи  Стародавня історія України: кам’яна доба, Трипілля, скіфи, античність і давні слов’яни. Русь-Україна та Королівство Руське XI–XIV ст.: храми, мозаїки, ікони та книжкова мініатюра. Українські землі XIV–XVI ст.: середньовічні фортеці, замки та оборонна архітектура. Козацька Україна: архітектура, іконопис і мистецтво доби Ренесансу та Бароко. Архітектура та скульптура доби Бароко.  Видання доповнено рекомендаціями щодо ефективного запам’ятовування, завданнями для самоперевірки та порадами з повторення навчального матеріалу. Учні можуть тренуватися розпізнавати історично-культурні пам’ятки за зображеннями, визначати їхню належність до певної епохи та мистецького стилю. Мінішпаргалку зручно використовувати як додатковий навчальний матеріал на уроках історії України, під час самостійних занять і підготовки до НМТ.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Скирда І. М., Селегєєв С.С.</param>
+<param name="Мова">українська</param>
+<param name="Вік">6-11 класи</param>
+<param name="Тип">Шпаргалка</param>
+<param name="Серія">Схеми і таблиці</param>
+<param name="Кількість сторінок">17</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-857-6</param>
+<param name="Формат, розмір">110х146 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33768" available="true" in_stock="true" selling_type="r" >
+<name>Мінішпаргалка Весна Історія України. Видатні постаті 7-11 класи, Скирда, Селегєєв</name>
+<vendorCode>9786176868569</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/minishparhalka-vesna-istoriia-ukrainy-vydatni-postati-7-11-klasy-skyrda-selehieiev/</url>
+<currencyId>UAH</currencyId>
+<categoryId>33</categoryId>
+<price>35</price>
+<picture>https://knigovan.com/image/catalog/products/33768/m-n-shpargalka-vesna-stor-ya-ukra-ni-storichno-kulturn-pam-yatki-6-11-klasi-skirda-seleg-v-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Мінішпаргалка з історії України «Видатні постаті» для 7–11 класів Компактний навчально-довідковий посібник, який допомагає учням запам’ятовувати видатних діячів України, розпізнавати їх за портретами та пригадувати найважливіші факти, події й досягнення. Матеріал представлено у вигляді портретів історичних особистостей, стислих біографічних відомостей та опорних асоціацій. Такий формат полегшує встановлення зв’язків між історичними постатями, їхньою діяльністю та відповідними періодами історії України. Основні тематичні розділи - Козацька Україна XVI–XVIII століть: Василь-Костянтин Острозький, Богдан Хмельницький, Петро Конашевич-Сагайдачний, Петро Дорошенко, Петро Могила, Іван Мазепа, Кирило Розумовський, Григорій Сковорода. - Українське відродження XIX століття: Іван Котляревський, Тарас Шевченко, Микола Костомаров, Пантелеймон Куліш, Маркіян Шашкевич, Михайло Драгоманов, Павло Чубинський, Іван Франко. - Україна наприкінці XIX — на початку XX століття: Агатангел Кримський, Леся Українка, Михайло Вербицький, Микола Міхновський, Соломія Крушельницька, Андрей Шептицький та інші діячі. - Радянська Україна 1920–1950-х років: Олександр Довженко, Роман Шухевич, Євген Коновалець, Степан Бандера, Августин Волошин, Йосиф Сліпий. - Шістдесятники та дисиденти: Василь Стус, Іван Дзюба, Василь Симоненко, Петро Григоренко, В’ячеслав Чорновіл, Левко Лук’яненко. На звороті обкладинки наведено практичні рекомендації щодо роботи з мінішпаргалкою, побудови асоціативних ланцюжків та самостійної перевірки знань. Посібник зручно використовувати під час уроків історії України, систематизації вивченого матеріалу, підготовки до контрольних робіт і національного мультипредметного тесту (НМТ).]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Скирда І. М., Селегєєв С.С.</param>
+<param name="Мова">українська</param>
+<param name="Вік">7-11 класи</param>
+<param name="Тип">Шпаргалка</param>
+<param name="Серія">Схеми і таблиці</param>
+<param name="Кількість сторінок">16</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-856-9</param>
+<param name="Формат, розмір">110х145 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33769" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Позакласне читання 2 клас Весна + електроний щоденник читача, 2026 рік</name>
+<vendorCode>9786176868637</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-pozaklasne-chytannia-2-klas-vesna-elektronyi-shchodennyk-chytacha-2026-rik/</url>
+<currencyId>UAH</currencyId>
+<categoryId>9</categoryId>
+<price>130</price>
+<picture>https://knigovan.com/image/catalog/products/33769/nush-pozaklasne-chitannya-3-klas-vesna-robota-za-dityachoyu-knizhkoyu-bezkoshtovno-shchodennik-chitacha-2024-r-k-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Позакласне читання 2 клас + електроний щоденник читача  Навчальний посібник, укладений Тамарою Маркотенко та Оленою Ємельяненко, спрямований на розвиток читацьких навичок, формування інтересу до літератури та розширення світогляду другокласників. До видання увійшли художні твори різних жанрів: казки, оповідання, байки, вірші та уривки з дитячих книжок. Тексти об’єднані в тематичні розділи, які знайомлять дітей із навколишнім світом, родинними цінностями, народною мудрістю та красою рідної природи. Тематичні розділи посібника  Моя професія — школяр Осінь збирає друзів Шукаємо мудрість у казках Книга — твій друг Моя сім’я — моя сила Хочеш бути щасливим — не будь лінивим Це моя Україна Розкрий таємниці зими-чарівниці Чи можна розумом силу побороти? Весняні дива навколо нас Найкращий лікар — сміх Літні пригоди  Особливу увагу приділено формуванню навичок роботи з книжкою: ознайомленню з її будовою, змістом, передмовою та умовними графічними позначками, пошуку потрібних творів. Запитання й творчі завдання до текстів сприяють усвідомленому читанню, розвитку уяви та вмінню висловлювати власні думки. Додаткові навчальні матеріали та «Щоденник читача» доступні за QR-кодом або посиланням, розміщеним у виданні. Посібник рекомендований для організації позакласного читання у школі та самостійних занять удома.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Ємельяненко О.В., Маркотенко Т.С.</param>
+<param name="Мова">українська</param>
+<param name="Вік">2 клас</param>
+<param name="Тип">Посібник для додаткового читання</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">128</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, чорно-біла</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-863-7</param>
+<param name="Формат, розмір">160x236 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33770" available="true" in_stock="true" selling_type="r" >
+<name>Посібник для перевірки знань Весна Швидкотести 2 клас (10 хвилин - 6 запитань - результат) Баришполь</name>
+<vendorCode>9786176868514</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/posibnyk-dlia-perevirky-znan-vesna-shvydkotesty-2-klas-10-khvylyn-6-zapytan-rezultat-baryshpol/</url>
+<currencyId>UAH</currencyId>
+<categoryId>9</categoryId>
+<price>50</price>
+<picture>https://knigovan.com/image/catalog/products/33770/nush-pozaklasne-chitannya-2-klas-vesna-elektroniy-shchodennik-chitacha-2026-r-k-2.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Швидкотести 2 клас – українська мова, математика, Я досліджую світ «Швидкотести. 2 клас» – практичний навчальний посібник Світлани Баришполь, розроблений для оперативної перевірки рівня засвоєння знань учнями другого класу. В основу видання покладено простий принцип: 10 хвилин — 6 запитань — результат. Такий формат дає змогу оцінити навчальні досягнення дитини без тривалих занять і надмірного навантаження. Особливості посібника  Три навчальні предмети в одному виданні — українська мова, математика та інтегрований курс «Я досліджую світ». Відповідність навчальній програмі — завдання охоплюють основні теми другого класу. Зручний тестовий формат — короткі запитання для оперативного оцінювання знань. Ефективне повторення — можливість закріпити вивчений матеріал і визначити прогалини у знаннях.  Посібник допоможе батькам відстежувати навчальний прогрес дитини, визначати теми, які потребують додаткової уваги, та організовувати короткі самостійні заняття вдома.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Баришполь С. В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">2 клас</param>
+<param name="Тип">контроль знань</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">40</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, двоколірний</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-851-4</param>
+<param name="Формат, розмір">165x236 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33771" available="true" in_stock="true" selling_type="r" >
+<name>Посібник для перевірки знань Весна Швидкотести 3 клас (10 хвилин - 6 запитань - результат) Баришполь</name>
+<vendorCode>9786176868521</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/posibnyk-dlia-perevirky-znan-vesna-shvydkotesty-3-klas-10-khvylyn-6-zapytan-rezultat-baryshpol/</url>
+<currencyId>UAH</currencyId>
+<categoryId>10</categoryId>
+<price>50</price>
+<picture>https://knigovan.com/image/catalog/products/33771/pos-bnik-dlya-perev-rki-znan-vesna-shvidkotesti-2-klas-10-hvilin-6-zapitan-rezultat-barishpol-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Швидкотести 3 клас – українська мова, математика, Я досліджую світ «Швидкотести. 3 клас» — навчальний посібник Світлани Баришполь, призначений для оперативної перевірки знань і закріплення матеріалу шкільної програми третього класу. Видання побудоване за принципом «10 хвилин — 6 запитань — результат», що дає змогу оцінити навчальні досягнення дитини без тривалих додаткових занять. Особливості та переваги посібника  Три предмети в одному виданні — українська мова, математика та інтегрований курс «Я досліджую світ». Різноманітні тестові завдання — допомагають перевірити знання та практичні вміння учня. Поступове ускладнення — завдання побудовані за принципом від простого до складного. Виявлення прогалин у знаннях — можливість визначити теми, які потребують повторення та додаткового опрацювання.  Посібник підходить для самостійної роботи вдома, систематичного повторення вивчених тем і контролю навчального прогресу дитини батьками.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Баришполь С. В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">3 клас</param>
+<param name="Тип">контроль знань</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">48</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, двоколірний</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-852-1</param>
+<param name="Формат, розмір">165x236 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33772" available="true" in_stock="true" selling_type="r" >
+<name>Посібник для перевірки знань Весна Швидкотести 4 клас (10 хвилин - 6 запитань - результат) Баришполь</name>
+<vendorCode>9786176868538</vendorCode>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/posibnyk-dlia-perevirky-znan-vesna-shvydkotesty-4-klas-10-khvylyn-6-zapytan-rezultat-baryshpol/</url>
+<currencyId>UAH</currencyId>
+<categoryId>11</categoryId>
+<price>50</price>
+<picture>https://knigovan.com/image/catalog/products/33772/pos-bnik-dlya-perev-rki-znan-vesna-shvidkotesti-3-klas-10-hvilin-6-zapitan-rezultat-barishpol-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Швидкотести 4 клас – українська мова, математика, Я досліджую світ «Швидкотести. 4 клас» — практичний навчальний посібник, призначений для експрес-перевірки знань, повторення та закріплення матеріалу шкільної програми четвертого класу. Видання побудоване за принципом «10 хвилин — 6 запитань — результат», що дозволяє за короткий час визначити рівень підготовки учня та виявити теми, які потребують додаткового опрацювання. Ключові особливості посібника  Три навчальні предмети — українська мова, математика та інтегрований курс «Я досліджую світ». Лаконічний формат тестування — перевірка знань без тривалих занять і надмірного навантаження. Доступність завдань — матеріал дібрано з урахуванням вікових особливостей четвертокласників. Зручність використання — можливість працювати з посібником як у школі, так і вдома.  Швидкотести стануть корисним інструментом для самостійної роботи учнів, поточного контролю знань учителями та відстеження навчального прогресу дитини батьками.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Автор">Баришполь С. В.</param>
+<param name="Мова">українська</param>
+<param name="Вік">4 клас</param>
+<param name="Тип">контроль знань</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">56</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">офсет, двоколірний</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-853-8</param>
+<param name="Формат, розмір">165x236 мм</param>
+<param name="Видавництво">Весна</param></offer>
+<offer id="33773" available="true" in_stock="true" selling_type="r" >
+<name>Комплект довідників із 12 шт. Мінішпаргалка Весна для 5-11 класів</name>
+<vendorCode>1210250</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/dovidnyky-1/komplekt-dovidnykiv-iz-12-sht-minishparhalka-vesna-dlia-5-11-klasiv/</url>
+<currencyId>UAH</currencyId>
+<categoryId>73</categoryId>
+<price>420</price>
+<picture>https://knigovan.com/image/catalog/products/33773/komplekt-dov-dnik-v-z-12-sht-m-n-shpargalka-vesna-dlya-5-11-klas-v-1.jpeg</picture>
+<vendor>Весна</vendor>
+<description>
+<![CDATA[Комплект довідників: Мінішпаргалка для 5-11 класів (12 шт.)   1. Мінішпаргалка. Хімія. 7-11 клас   Компактний довідник, який містить найважливіші правила, формули, таблиці та поняття зі шкільного курсу хімії. На 16 сторінках зібрано лише корисну й необхідну інформацію для швидкого повторення матеріалу та зручного користування під час навчання. У посібнику подано основні хімічні формули, валентності, періодичну систему, типи реакцій, властивості речовин і ключові теми, що вивчаються у 7–11 класах. Матеріал структурований коротко та зрозуміло, без зайвої теорії, щоб учень міг легко знайти потрібну інформацію у будь-який момент. Завдяки компактному мініформату шпаргалка завжди буде під рукою — у школі, вдома чи під час підготовки до контрольних робіт і тестів. Надійний помічник для учнів, які хочуть систематизувати знання та впевнено орієнтуватися у шкільному курсі хімії.   2. Мінішпаргалка. Фізика. 7-9 клас   Компактний довідник, у якому зібрано найважливіші формули, правила, закони та поняття шкільного курсу фізики. На 16 сторінках подано лише необхідну інформацію для швидкого повторення та зручного користування під час навчання. У посібнику зібрано основні теми з механіки, теплових явищ, електрики, оптики та інших розділів фізики, які вивчаються у 7–9 класах. Матеріал структурований коротко й зрозуміло, без зайвої теорії, щоб учень міг легко знайти потрібну формулу чи правило у будь-який момент. Завдяки компактному формату мінішпаргалка завжди буде під рукою — у школі, вдома чи під час підготовки до контрольних робіт. Надійний помічник для учнів, які хочуть швидко систематизувати знання та впевнено почуватися на уроках фізики.   3. Мінішпаргалка. Українська мова. Фонетика. Морфеміка. Морфологія. 5-11 клас   Компактний довідник, у якому зібрано найважливіші правила та поняття шкільного курсу української мови. На 16 сторінках подано лише необхідну інформацію: звуки й букви, будову слова, частини мови, орфограми, мовні правила, схеми та таблиці для швидкого повторення матеріалу. Посібник допоможе легко систематизувати знання, швидко знаходити потрібні теми та краще підготуватися до уроків, контрольних робіт і тестів. Матеріал викладено коротко, зрозуміло та без зайвої теорії, що робить шпаргалку зручною для щоденного використання. Завдяки компактному мініформату довідник завжди буде під рукою — у школі, вдома чи під час підготовки до занять. Чудовий помічник для учнів 5–11 класів, які прагнуть впевнено володіти правилами української мови.   4. Мінішпаргалка. Українська мова. Сінтаксіс 5-11 клас   Компактний довідник, який допоможе швидко повторити та систематизувати найважливіші теми з синтаксису української мови. На 16 сторінках зібрано основні правила, схеми, види речень, члени речення, пунктуаційні особливості та інші важливі теми шкільної програми. Матеріал подано коротко, зрозуміло та структуровано, щоб учень міг легко знайти потрібну інформацію під час уроків, виконання домашніх завдань або підготовки до контрольних і тестів. Лише найнеобхідніше — без зайвого перевантаження теорією. Завдяки зручному мініформату шпаргалку легко носити із собою та використовувати у будь-який момент. Надійний помічник для учнів 5–11 класів, який допоможе краще засвоїти правила синтаксису та впевнено застосовувати їх на практиці.   5. Мінішпаргалка. Англійська мова 5-11 клас   Компактний довідник, у якому зібрано найнеобхідніші правила та теми шкільного курсу англійської мови. На 16 сторінках подано лише корисну інформацію: граматичні правила, часові форми, основні конструкції, таблиці, винятки та найуживанішу лексику для швидкого повторення та навчання. Завдяки зручному мініформату шпаргалка легко поміститься у рюкзак чи пенал і завжди буде під рукою під час уроків, виконання домашніх завдань або підготовки до контрольних робіт. Матеріал структурований просто та зрозуміло, щоб учень міг швидко знайти потрібну тему та легко повторити основні правила англійської мови. Ідеальний помічник для школярів 5–11 класів, який допоможе систематизувати знання, покращити розуміння граматики та впевненіше користуватися англійською мовою у навчанні.   6. Мінішпаргалка. Геометрія. 7-9 клас   Компактний довідник, у якому зібрано найважливіші правила, формули, теореми та геометричні поняття шкільного курсу. Уся інформація подана коротко, зрозуміло та структуровано, щоб учень міг швидко знайти потрібну тему та легко повторити матеріал. На 16 сторінках — лише найкорисніше: властивості геометричних фігур, формули площ і об’ємів, основні теореми, ознаки рівності трикутників, правила побудови та інші важливі теми без зайвого перевантаження теорією. Завдяки зручному мініформату шпаргалку легко носити із собою та використовувати під час підготовки до уроків, самостійних і контрольних робіт. Надійний помічник для учнів 7–9 класів, який допоможе систематизувати знання та впевнено почуватися на уроках геометрії.   7. Мінішпаргалка. Алгебра 7-11 клас   Компактний довідник-помічник, у якому зібрано найважливіші правила, формули, властивості та приклади з алгебри шкільної програми. Посібник створений для швидкого повторення матеріалу, підготовки до самостійних, контрольних і діагностичних робіт. Уся інформація подана коротко, зрозуміло та структуровано — без зайвого теоретичного навантаження. У посібнику:    основні числові множини; модуль числа та його властивості; степені та їх властивості; формули скороченого множення; розкладання многочленів на множники; квадратні корені та їх властивості; таблиця квадратів цілих чисел; приклади застосування формул і правил.    Завдяки компактному формату «Мінішпаргалку» зручно носити із собою та використовувати у школі, вдома чи під час підготовки до уроків.   8. Мінішпаргалка. Математика. 5-6 клас   Компактний довідник для школярів, у якому зібрано найважливіші правила, формули та математичні поняття шкільної програми. Усе подано коротко, зрозуміло та без зайвої інформації, щоб учень міг швидко знайти потрібну тему та легко повторити матеріал. Зручний формат дозволяє завжди мати шпаргалку під рукою — у школі, вдома чи під час підготовки до самостійних і контрольних робіт. Посібник допоможе систематизувати знання, краще запам’ятати основні теми та впевненіше виконувати математичні завдання. Ідеальний помічник для швидкого повторення, підготовки до уроків і щоденного навчання у 5–6 класах.   9. Мінішпаргалка. Історія України. Історично-культурні пам’ятки 6-11 класи   Компактний ілюстрований посібник із зображеннями історично-культурних пам’яток України, стислими описами та опорними асоціаціями для запам’ятовування. Основні тематичні розділи  Стародавня історія України. Русь-Україна та Королівство Руське XI–XIV ст. Українські землі XIV–XVI ст. Козацька Україна. Архітектура та скульптура доби Бароко.  Містить поради для запам’ятовування та завдання для самоперевірки. Підходить для повторення матеріалу й підготовки до НМТ з історії України.   10. Мінішпаргалка. Історія України. Видатні постаті 7-11 класи   Компактний довідковий посібник із портретами видатних діячів України, короткими біографічними відомостями та опорними асоціаціями для запам’ятовування ключових історичних фактів і подій. Основні тематичні розділи  Козацька Україна XVI–XVIII століть. Українське відродження XIX століття. Україна наприкінці XIX — на початку XX століття. Радянська Україна 1920–1950-х років. Шістдесятники та дисиденти.  Видання містить рекомендації для ефективного запам’ятовування та завдання для самоперевірки. Підходить для повторення шкільного матеріалу, систематизації знань і підготовки до НМТ з історії України.   11. Мінішпаргалка. Фізика 10-11 класи   Компактний довідковий посібник з основними формулами та законами шкільного курсу фізики. Матеріал систематизовано в таблицях із поясненнями позначень фізичних величин та одиниць вимірювання. Основні тематичні розділи  Молекулярна фізика. Основи термодинаміки. Електричний струм. Магнітне поле. Електромагнітні коливання і хвилі. Геометрична оптика.  Підходить для швидкого пошуку формул, виконання завдань, повторення навчального матеріалу та підготовки до контрольних робіт.   12. Мінішпаргалка. Геометрія 10-11 класи   Компактний довідковий посібник з основними поняттями, властивостями та теоремами шкільного курсу геометрії для 10–11 класів. Матеріал подано у вигляді стислих визначень, формул, наочних схем і рисунків. Основні тематичні розділи  Основні поняття та аксіоми стереометрії. Взаємне розміщення прямих і площин у просторі. Паралельність прямих і площин. Похилі та їхні проєкції. Теорема про три перпендикуляри. Кути та перпендикулярність у просторі. Декартові координати у просторі. Відстань між точками та координати середини відрізка. Вектори у просторі та операції над ними.  Підходить для швидкого пошуку формул і теорем, виконання завдань, повторення матеріалу та підготовки до контрольних робіт.]]></description>
+<quantity_in_stock>100</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">5-11 класи</param>
+<param name="Тип">Шпаргалка, комплект</param>
+<param name="Серія">Схеми і таблиці</param>
+<param name="Кількість сторінок">16+16+16+16+16+16+16+16++16+19+18</param>
+<param name="Рік видання">2026</param>
+<param name="Тип паперу">кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-617-686-806-4, 978-617-686-802-6, 978-617-686-815-6, 978-617-686-807-1, 978-617-686-801-9, 978-617-686-806-4, 978-617-686-805-7, 978-617-686-804-0, 978-617-686-857-6, 978-617-686-856-9, 978-617-686-860-6, 978-617-686-834-7</param>
+<param name="Формат, розмір">110х145 мм</param>
 <param name="Видавництво">Весна</param></offer></offers></shop></yml_catalog>
