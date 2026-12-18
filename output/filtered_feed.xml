@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-17 12:00">
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd"> <yml_catalog date="2026-12-18 12:00">
 <shop>
 <url>https://knigovan.com/</url>
 <name>Книгован</name>
@@ -281,9 +281,9 @@
 
 
 <offer id="23936" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 1 клас</name>
+<name>НУШ Тренажер УЛА з математики 1 клас </name>
 <vendorCode>9789662847789</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-z-matematyky-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-ula-z-matematyky-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>46</price>
@@ -304,9 +304,9 @@
 <param name="ISBN">9789662847789</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="23937" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 2 клас</name>
+<name>НУШ Тренажер УЛА з математики 2 клас</name>
 <vendorCode>9789662847796</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-z-matematyky-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-ula-z-matematyky-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>46</price>
@@ -327,9 +327,9 @@
 <param name="ISBN">9789662847796</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="23938" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 3 клас</name>
+<name>НУШ Тренажер УЛА з математики 3 клас</name>
 <vendorCode>9789662847802</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-z-matematyky-3-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-ula-z-matematyky-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -350,9 +350,9 @@
 <param name="ISBN">9789662847802</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="23939" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з математики 4 клас</name>
+<name>НУШ Тренажер УЛА з математики 4 клас</name>
 <vendorCode>9789662847819</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/nush-trenazher-z-matematyky-4-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/nush-trenazher-ula-z-matematyky-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>50</price>
@@ -3408,9 +3408,9 @@
 
 
 <offer id="24283" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 2 клас. Reading</name>
+<name>Тренажер з англійської мови 2 клас УЛА Reading</name>
 <vendorCode>9789662840797</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-2-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-2-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>50</price>
@@ -3429,9 +3429,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662840797</param></offer>
 <offer id="24284" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 1 клас. Reading</name>
+<name>Тренажер з англійської мови 1 клас УЛА Reading</name>
 <vendorCode>9789662840780</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-1-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-1-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>50</price>
@@ -3450,9 +3450,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662840780</param></offer>
 <offer id="24285" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 3 клас. Reading</name>
+<name>Тренажер з англійської мови 3 клас УЛА Reading</name>
 <vendorCode>9789662840803</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-3-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-3-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -3471,9 +3471,9 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">9789662840803</param></offer>
 <offer id="24286" available="true" in_stock="true" selling_type="r" >
-<name>Тренажер з англійської мови 4 клас. Reading</name>
+<name>Тренажер з англійської мови 4 клас УЛА Reading</name>
 <vendorCode>9789662840810</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-4-klas-reading/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/inozemni-movy-1-4-klasy/trenazher-z-anhliiskoi-movy-4-klas-ula-reading/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>50</price>
@@ -4482,9 +4482,9 @@
 
 
 <offer id="24418" available="true" in_stock="true" selling_type="r" >
-<name>Пам’ятка молодшому школярику</name>
+<name>Довідник віяло УЛА Пам’ятка молодшому школяру</name>
 <vendorCode>9786177576067</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-molodshomu-shkoliaryku/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyk-viialo-ula-pam-iatka-molodshomu-shkoliaru/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>25</price>
@@ -4496,8 +4496,8 @@
 <param name="Автор">Столяренко А. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">начальная школа</param>
-<param name="Тип">Экспресс-словарь</param>
-<param name="Серія">Все базовые правила</param>
+<param name="Тип">Довідник-віяло</param>
+<param name="Серія">Пам’ятка для початкової школи</param>
 <param name="Кількість сторінок">10</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9786177576067</param></offer>
@@ -5875,9 +5875,9 @@
 
 
 <offer id="24592" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова 3 клас. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА Українська мова 3 клас</name>
 <vendorCode>9789662845167</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/ukrainska-mova-3-klas-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/pam-iatka-dlia-pochatkovoi-shkoly-ula-ukrainska-mova-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>17</price>
@@ -5897,9 +5897,9 @@
 <param name="ISBN">9789662845167</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24593" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова 4 клас. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Українська мова 4 клас</name>
 <vendorCode>9789662845174</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/ukrainska-mova-4-klas-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/dovidnyky/pam-iatka-dlia-pochatkovoi-shkoly-ula-ukrainska-mova-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>17</price>
@@ -5919,9 +5919,9 @@
 <param name="ISBN">9789662845174</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24594" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Алфавіт та прописи 1-2 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Англійська мова Алфавіт та прописи 1-2 класи </name>
 <vendorCode>9789662845129</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-mova-alfavit-ta-propysy-1-2-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-anhliiska-mova-alfavit-ta-propysy-1-2-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>17</price>
@@ -5941,9 +5941,9 @@
 <param name="ISBN">9789662845129</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24595" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Базова лексика 1-4 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Англійська мова Базова лексика 1-4 класи</name>
 <vendorCode>9789662845136</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-mova-bazova-leksyka-1-4-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-anhliiska-mova-bazova-leksyka-1-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>17</price>
@@ -5963,9 +5963,9 @@
 <param name="ISBN">9789662845136</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24596" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Розмовні теми та діалоги 2-4 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Англійська мова Розмовні теми та діалоги 2-4 класи</name>
 <vendorCode>9789662845143</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/anhliiska-mova-rozmovni-temy-ta-dialohy-2-4-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-anhliiska-mova-rozmovni-temy-ta-dialohy-2-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>17</price>
@@ -6098,9 +6098,9 @@
 
 
 <offer id="24639" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Усі види розборів 1-4 класи. Довідник школяра</name>
+<name>Пам’ятка для початкової школи УЛА  Українська мова Усі види розборів 1-4 класи </name>
 <vendorCode>9789662845303</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/ukrainska-mova-usi-vydy-rozboriv-1-4-klasy-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pam-iatka-dlia-pochatkovoi-shkoly-ula-ukrainska-mova-usi-vydy-rozboriv-1-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>33</categoryId>
 <price>17</price>
@@ -6121,9 +6121,9 @@
 <param name="Формат, розмір">21×20 см.</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24640" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 1 клас</name>
+<name>Я відмінник УЛА Українська мова Тести 1 клас</name>
 <vendorCode>9789662845044</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ukrainska-mova-testy-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>40</price>
@@ -6143,9 +6143,9 @@
 <param name="ISBN">9789662845044</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24641" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 2 клас</name>
+<name>Я відмінник УЛА Українська мова Тести 2 клас</name>
 <vendorCode>9789662845051</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ukrainska-mova-testy-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>50</price>
@@ -6165,9 +6165,9 @@
 <param name="ISBN">9789662845051</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24642" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 3 клас</name>
+<name>Я відмінник УЛА  Українська мова Тести 3 клас</name>
 <vendorCode>9789662845068</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ukrainska-mova-testy-3-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -6187,9 +6187,9 @@
 <param name="ISBN">9789662845068</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24643" available="true" in_stock="true" selling_type="r" >
-<name>Українська мова. Тести 4 клас</name>
+<name>Я відмінник УЛА  Українська мова Тести 4 клас</name>
 <vendorCode>9789662845075</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/ukrainska-mova-testy-4-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/ya-vidminnyk-ula-ukrainska-mova-testy-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>50</price>
@@ -6209,9 +6209,9 @@
 <param name="ISBN">9789662845075</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24644" available="true" in_stock="true" selling_type="r" >
-<name>Прописи. Чистописання 1 клас</name>
+<name>Я відмінник УЛА Прописи Чистописання 1 клас</name>
 <vendorCode>9789662845266</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/propysy-chystopysannia-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-vidminnyk-ula-propysy-chystopysannia-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>30</price>
@@ -6231,9 +6231,9 @@
 <param name="ISBN">9789662845266</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24645" available="true" in_stock="true" selling_type="r" >
-<name>Прописи. Чистописання 2 клас</name>
+<name>Я відмінник УЛА Прописи Чистописання 2 клас</name>
 <vendorCode>9789662845273</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/propysy-chystopysannia-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ya-vidminnyk-ula-propysy-chystopysannia-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>30</price>
@@ -6253,9 +6253,9 @@
 <param name="ISBN">9789662845273</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24646" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко по складах. 1 клас</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко по складах 1 клас</name>
 <vendorCode>9789662845112</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/tekhnika-chytannia-chytaiemo-shvydko-po-skladakh-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-po-skladakh-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>40</price>
@@ -6267,7 +6267,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">1 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -6275,9 +6275,9 @@
 <param name="ISBN">9789662845112</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24647" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко й правильно. 2 клас</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко й правильно 2 клас</name>
 <vendorCode>9789662845105</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-pravylno-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-y-pravylno-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>40</price>
@@ -6289,7 +6289,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -6297,9 +6297,9 @@
 <param name="ISBN">9789662845105</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24648" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко й аналізуємо. 3-4 класи</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко й аналізуємо 3-4 класи</name>
 <vendorCode>9789662845082</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-analizuiemo-3-4-klasy/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-y-analizuiemo-3-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>40</price>
@@ -6311,7 +6311,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3-4 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -6319,9 +6319,9 @@
 <param name="ISBN">9789662845082</param>
 <param name="Формат, розмір">16,5×21,5 см.</param></offer>
 <offer id="24649" available="true" in_stock="true" selling_type="r" >
-<name>Техніка читання. Читаємо швидко й осмислено. 3-4 класи</name>
+<name>Я відмінник УЛА  Техніка читання Читаємо швидко й осмислено 3-4 класи</name>
 <vendorCode>9789662845099</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/tekhnika-chytannia-chytaiemo-shvydko-y-osmysleno-3-4-klasy/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/ya-vidminnyk-ula-tekhnika-chytannia-chytaiemo-shvydko-y-osmysleno-3-4-klasy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>40</price>
@@ -6333,7 +6333,7 @@
 <param name="Автор">Таровита І. О.</param>
 <param name="Мова">українська</param>
 <param name="Вік">3-4 клас</param>
-<param name="Тип">контроль знань</param>
+<param name="Тип">Техніка читання</param>
 <param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">офсет, двоколірна</param>
@@ -6588,9 +6588,9 @@
 
 
 <offer id="24719" available="true" in_stock="true" selling_type="r" >
-<name>Шпаргалка старшокласника: Алгебра Геометрія Фізика Хімія</name>
+<name>Шпаргалка старшокласника УЛА Алгебра Геометрія Фізика Хімія</name>
 <vendorCode>9789662844405</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-alhebra-heometriia-fizyka-khimiia/</url>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-ula-alhebra-heometriia-fizyka-khimiia/</url>
 <currencyId>UAH</currencyId>
 <categoryId>73</categoryId>
 <price>35</price>
@@ -6606,11 +6606,12 @@
 <param name="Кількість сторінок">40</param>
 <param name="Тип паперу">офсет</param>
 <param name="ISBN">9789662844405</param>
-<param name="Формат, розмір">10×12,5 см</param></offer>
+<param name="Формат, розмір">10×12,5 см</param>
+<param name="Видавництво">Ула</param></offer>
 <offer id="24720" available="true" in_stock="true" selling_type="r" >
-<name>Шпаргалка старшокласника: Українська мова Англійська мова Історія України</name>
+<name>Шпаргалка старшокласника УЛА Українська мова Англійська мова Історія України</name>
 <vendorCode>9789662844412</vendorCode>
-<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-ukrainska-mova-anhliiska-mova-istoriia-ukrainy/</url>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/shparhalka-starshoklasnyka-ula-ukrainska-mova-anhliiska-mova-istoriia-ukrainy/</url>
 <currencyId>UAH</currencyId>
 <categoryId>73</categoryId>
 <price>35</price>
@@ -6626,7 +6627,8 @@
 <param name="Кількість сторінок">40</param>
 <param name="Тип паперу">офсет</param>
 <param name="ISBN">9789662844412</param>
-<param name="Формат, розмір">10×12,5 см</param></offer>
+<param name="Формат, розмір">10×12,5 см</param>
+<param name="Видавництво">Ула</param></offer>
 
 
 
@@ -7407,9 +7409,9 @@
 <param name="Видавництво">Оріон</param></offer>
 
 <offer id="24787" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 1 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 1 клас</name>
 <vendorCode>9789662845358</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/anhliiska-mova-testy-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>40</price>
@@ -7419,18 +7421,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 1 клас " допоможе учням 1 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">1 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845358</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24788" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 2 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 2 клас</name>
 <vendorCode>9789662845365</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/anhliiska-mova-testy-2-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>40</price>
@@ -7440,18 +7443,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 2 клас " допоможе учням 2 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">2 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845365</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24789" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 3 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 3 клас</name>
 <vendorCode>9789662845372</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/anhliiska-mova-testy-3-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>40</price>
@@ -7461,18 +7465,19 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 3 клас " допоможе учням 3 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>100</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">2 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845372</param>
 <param name="Формат, розмір">16,5×21,5 см</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="24790" available="true" in_stock="true" selling_type="r" >
-<name>Англійська мова. Тести 4 клас</name>
+<name>Я відмінник УЛА Англійська мова Тести 4 клас</name>
 <vendorCode>9789662845389</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/anhliiska-mova-testy-4-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/ya-vidminnyk-ula-anhliiska-mova-testy-4-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>11</categoryId>
 <price>40</price>
@@ -7482,9 +7487,10 @@
 <![CDATA[Продовжують серію "Я ВІДМІННИК!" видання з англійської мови. Вони містять довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Видання допоможуть учням успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі.     Ця книга " Англійська мова. Тести 4 клас " допоможе учням 4 класу успішно підготуватися до тестових підсумкових завдань з англійської мови в молодшій школі. У виданні міститься довідковий матеріал до кожної теми, підготовчі вправи (завдання з відкритою формою відповіді та творчі завдання), а також тематичні тести. Кожен розділ упорядковано відповідно до нової програми Міністерства освіти і науки України.]]></description>
 <quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Чіміріс Ю. В.</param>
+<param name="Предмет">Англійська мова</param>
 <param name="Мова">українська, англійська</param>
 <param name="Вік">2 клас</param>
-<param name="Серія">Нова українська школа</param>
+<param name="Серія">Я відмінник!</param>
 <param name="Кількість сторінок">48</param>
 <param name="Тип паперу">кольорова</param>
 <param name="ISBN">9789662845389</param>
@@ -7598,9 +7604,9 @@
 
 
 <offer id="24809" available="true" in_stock="true" selling_type="r" >
-<name>Математика 3 клас. Довідник школяра</name>
+<name>Пам&apos;ятка для початкової школи УЛА Математика 3 клас</name>
 <vendorCode>9789662845440</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/matematyka-3-klas-dovidnyk-shkoliara/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/pamiatka-dlia-pochatkovoi-shkoly-ula-matematyka-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>17</price>
@@ -11184,7 +11190,7 @@
 <vendor>Пiдручники i посiбники</vendor>
 <description>
 <![CDATA[Книжка "Літературне джерельце: книжка для читання. 2 клас  " містить науково-пізнавальні, художні твори українських та зарубіжних авторів, казки, приказки, прислів’я, загадки на теми для додаткового читання, які відповідають вимогам Державного стандарту початкової освіти, Типовій освітній програмі з читання за редакцією О. Я. Савченко та Типовій освітній програмі для початкової школи за редакцією Р. Б. Шияна. Творчі й логічні завдання в кінці кожної теми допоможуть дітям краще зрозуміти прочитане.      Для учнів, учителів, батьків, вихователів, усіх, хто цікавиться питанням навчання, виховання і розвитку дітей.]]></description>
-<quantity_in_stock>3</quantity_in_stock>
+<quantity_in_stock>2</quantity_in_stock>
 <param name="Автор">Кордуба Н.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -13496,7 +13502,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA["НУШ. Атлас + контурні карти. Оріон Я досліджую світ 1-2 клас  " -  є диний в Україні навчальний картографічний посібник для нової української школи з курсу “Я досліджую світ”. Частина навчально-методичного, комплекту разом з підручником і зошитом, за темою “Я досліджую світ”.   Головні особливості атласу:      наявність карт «Моя Україна», «Рослини України», «Тварини України», «Перелітні птахи», «Збереження природи України», «Мій рідний край»;   наявність схеми «Як природні тіла перетворюються на рукотворні»;   наявність на тематичних картах України рельєфу, що зображений художнім способом;   відповідність чинним навчальним програмам;   наявність позапрограмного матеріалу;   наявність карт, створених за актуальними даними міжнародних організацій: Міжнародного фонду дикої природи, Міжнародного союзу охорони природи, Національного аерокосмічного агентства США, Центральної геофізичної обсерваторії України, Міністерства екології України та інших.      Атлас створено з любов’ю креативною командою картографів та дизайнерів, що є батьками дітей молодшого шкільного віку з гаслом «Найкраще та найцікавіше для дітей».   Атлас має відповідний гриф Міністерства освіти і науки України та санітарний висновок Державної служби України з питань безпечності харчових продуктів та захисту споживачів.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Автор">Гільберг Т. Г.</param>
 <param name="Предмет">Я досліджую світ</param>
 <param name="Мова">українська</param>
@@ -18125,7 +18131,7 @@
 <param name="Формат, розмір">А5 (150*210 мм)</param>
 <param name="Видавництво">Основа</param></offer>
 <offer id="26216" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 4 клас</name>
+<name>НУШ Тренажер УЛА з української мови 4 клас</name>
 <vendorCode>9789662849325</vendorCode>
 <url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/4-klas-1/nush-trenazher-z-ukrainskoi-movy-4-klas/</url>
 <currencyId>UAH</currencyId>
@@ -18148,9 +18154,9 @@
 <param name="ISBN">9789662849325</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="26217" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 3 клас</name>
+<name>НУШ Тренажер УЛА  з української мови 3 клас</name>
 <vendorCode>9789662849318</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-z-ukrainskoi-movy-3-klas-1/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/3-klas-1/nush-trenazher-ula-z-ukrainskoi-movy-3-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>10</categoryId>
 <price>50</price>
@@ -18171,9 +18177,9 @@
 <param name="ISBN">9789662849318</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="26218" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 2 клас</name>
+<name>НУШ Тренажер УЛА з української мови 2 клас</name>
 <vendorCode>9789662849301</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-z-ukrainskoi-movy-2-klas-1/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/2-klas-1/nush-trenazher-ula-z-ukrainskoi-movy-2-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>9</categoryId>
 <price>46</price>
@@ -18194,9 +18200,9 @@
 <param name="ISBN">9789662849301</param>
 <param name="Видавництво">Ула</param></offer>
 <offer id="26219" available="true" in_stock="true" selling_type="r" >
-<name>НУШ Тренажер з української мови 1 клас</name>
+<name>НУШ Тренажер УЛА з української мови 1 клас</name>
 <vendorCode>9789662849295</vendorCode>
-<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-z-ukrainskoi-movy-1-klas/</url>
+<url>https://knigovan.com/pochatkova-shkola-nush/posibnyky-ta-robochi-zoshyty/1-klas-1/nush-trenazher-ula-z-ukrainskoi-movy-1-klas/</url>
 <currencyId>UAH</currencyId>
 <categoryId>8</categoryId>
 <price>46</price>
@@ -32145,7 +32151,29 @@
 <param name="Тип обкладинки">м&apos;яка</param>
 <param name="ISBN">978-966-991-155-1</param>
 <param name="Видавництво">Оріон</param></offer>
-
+<offer id="27753" available="true" in_stock="true" selling_type="r" >
+<name>НУШ Атлас інтегрований курс Оріон Вступ історії України та громадянської освіти 5 клас</name>
+<vendorCode>978-966-991-209-1</vendorCode>
+<url>https://knigovan.com/serednia-ta-starsha-shkola-nush/robochi-zoshyty-ta-posibnyky/nush-atlas-intehrovanyi-kurs-orion-vstup-istorii-ukrainy-ta-hromadianskoi-osvity-5-klas/</url>
+<currencyId>UAH</currencyId>
+<categoryId>47</categoryId>
+<price>100</price>
+<picture>https://knigovan.com/image/catalog/unixml/54/27753/nush_atlas_integrovaniy_kurs_orion_vstup_istori_ukra_ni_ta_gromadyansko_osviti_5_klas.jpg</picture>
+<vendor>Оріон</vendor>
+<description>
+<![CDATA[Вступ історії України та громадянської освіти НУШ 5 клас. Атлас інтегрований курс   Атлас створено відповідно до модельної навчальної програми «Вступ до історії України та громадянської освіти. 5 клас» для закладів загальної середньої освіти (автори: Бурлака О. В., Власова Н. С., Желіба О. В., Майорський В. В., Піскарьова І. О., Щупак І. Я.). У ньому реалізовано вимоги Державного стандарту базової середньої освіти (2020 р.) і втілено ідеї Нової української школи.   Підручник ознайомлює учнів з основами історії як науки про минуле людства. Він також має на меті зацікавити та розвинути інтерес до навчального курсу, сприяти осмисленню школярами подій минулого в контексті його зв’язків із сьогоденням, формуванню обрисів майбутнього. Підручник реалізує засади компетентнісно орієнтованого навчання та формує наскрізні вміння. Навчальні тексти та методичний апарат забезпечують розвиток історико-хронологічного, геопросторового, критичного і системного мислення, творчих здібностей, а також сприяють усвідомленню власних прав і гідності, формуванню поваги до прав і гідності інших людей.]]></description>
+<quantity_in_stock>30</quantity_in_stock>
+<param name="Мова">українська</param>
+<param name="Вік">5 клас</param>
+<param name="Тип">Атлас</param>
+<param name="Серія">Нова українська школа (НУШ)</param>
+<param name="Кількість сторінок">16 + вкладка 4 с; кількість карт: 25</param>
+<param name="Рік видання">2022</param>
+<param name="Тип паперу">офсет, кольорова</param>
+<param name="Тип обкладинки">м&apos;яка</param>
+<param name="ISBN">978-966-991-209-1</param>
+<param name="Формат, розмір">205х300 мм</param>
+<param name="Видавництво">Оріон</param></offer>
 
 <offer id="27755" available="true" in_stock="true" selling_type="r" >
 <name>НУШ Прописи Підручники і посібники Робочий зошит для формування навичок письма в широку лінію 3 клас Сапун Г.</name>
@@ -32401,7 +32429,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA[НУШ Атлас з контурними картами Оріон Пізнаємо природу 5 клас   Атлас видавництва Оріон складено за програмою загальноосвітніх навчальних закладів України для курсу історії України за 5 клас. Атлас включає в себе карти, схеми, кольорові ілюстрації, контурні карти, а також багато корисної навчальної інформації.]]></description>
-<quantity_in_stock>5</quantity_in_stock>
+<quantity_in_stock>1</quantity_in_stock>
 <param name="Мова">українська</param>
 <param name="Вік">5 клас</param>
 <param name="Тип">Атлас</param>
@@ -44955,7 +44983,7 @@
 <vendor>Белкар-книга</vendor>
 <description>
 <![CDATA[Урок доброти. Оповідання Гуріна В. Серія: Читаю сам  Ця книга - для дітей, які роблять перші кроки в самостійному читанні. Маленький читач познайомиться з гарними вчинками своїх ровесників. На прикладах таких дівчаток і хлопчиків діти навчаться ввічливості, доброті, працелюбності, любити своїх близьких і друзів, а також тварин. Зустрінуться і з прикладами поганих вчинків — то ж хай вони і їх пізнають і осудять.    Для дошкільнят і дітей молодшого шкільного віку.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>99</quantity_in_stock>
 <param name="Автор">Гуріна В. В.</param>
 <param name="Мова">українська</param>
 <param name="Вік">5-8 рокiв</param>
@@ -79243,7 +79271,7 @@
 <vendor>Основа</vendor>
 <description>
 <![CDATA[НУШ Комплект зошитів 2 клас Веселий тренажер Українська мова + Математика 5000 завдань У складі комплекту:    1. Математика. 5000 завдань. 2 клас   Посібник стане у пригоді для самостійної роботи вдома, а також на уроках математики у школі, сприяючи розвитку логічного мислення, уваги та швидкості обчислень. Усередині на другокласників чекають:     зразки різних способів обчислень; алгоритми розв*язання задач; вправи на відпрацювання правил знаходження невідомих компонентів.    Завдання відповідають програмним вимогам НУШ та структуровані за рівнем складності, що дає змогу учням поступово удосконалювати свої математичні вміння. Всього у посібнику 5000 завдань   2. Українська мова. 2 клас. 5000 завдань   Посібник стане у пригоді для самостійної роботи вдома, а також на уроках української мови у школі, сприяючи формуванню та вдосконаленню базових умінь молодших школярів. Усередині на школярів чекають:     основні правила орфографії та пунктуації з простими поясненнями, різноманітні завдання для відпрацювання.    Робота над мовним матеріалом посібника дає змогу вдосконалити практичні навички дітей із правопису.  Завдання відповідають програмовим вимогам НУШ та перевірені досвідом педагогів-практиків. Всього у посібнику 5000 завдань]]></description>
-<quantity_in_stock>96</quantity_in_stock>
+<quantity_in_stock>94</quantity_in_stock>
 <param name="Автор">Т.В. Чернова, Умущенко О. Л.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -87628,7 +87656,7 @@
 <vendor>Оріон</vendor>
 <description>
 <![CDATA[ДПА 2027 Комплект Збірник підсумкових робіт Українська мова та читання + Математика 4 клас.  1. Математика 4 клас НУШ. Збірник підсумкових робіт ДПА 2027.  Відповідає методичним рекомендаціям щодо оцінювання результатів навчання учнів початкової школи НУШ.  2. Збірник підсумкових інтегрованих робіт з української мови та читання 4 клас НУШ ДПА 2027.  Відповідає методичним рекомендаціям щодо оцінювання результатів навчання учнів початкової школи НУШ.]]></description>
-<quantity_in_stock>2</quantity_in_stock>
+<quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Катерина Пономарьова, Любов Гайова; Наталія Листопад, Софія Степаненко</param>
 <param name="Предмет">Математика, Українська мова та читання</param>
 <param name="Мова">українська</param>
@@ -88658,7 +88686,7 @@
 <![CDATA[НУШ Зошит-практикум Здоров'я, безпека та добробут 9 клас Воронцова Т. Робочий зошит «Здоров’я, безпека та добробут» створено відповідно до Державного стандарту базової середньої освіти та авторської модельної навчальної програми «Здоров’я, безпека та добробут. 7–9 класи (інтегрований курс)». Зошит є частиною авторського навчально-методичного комплекту, до якого також входять: підручник, навчальна програма, орієнтовне календарне планування, методичний посібник.]]></description>
 <quantity_in_stock>5</quantity_in_stock>
 <param name="Автор">Тетяна Воронцова</param>
-<param name="Предмет">Основи здоровʼя</param>
+<param name="Предмет">Основи здоров&apos;я</param>
 <param name="Мова">українська</param>
 <param name="Вік">9 клас</param>
 <param name="Тип">Робочий зошит</param>
@@ -90475,7 +90503,7 @@
 <vendor>Весна</vendor>
 <description>
 <![CDATA[Позакласне читання 2 клас + електроний щоденник читача  Навчальний посібник, укладений Тамарою Маркотенко та Оленою Ємельяненко, спрямований на розвиток читацьких навичок, формування інтересу до літератури та розширення світогляду другокласників. До видання увійшли художні твори різних жанрів: казки, оповідання, байки, вірші та уривки з дитячих книжок. Тексти об’єднані в тематичні розділи, які знайомлять дітей із навколишнім світом, родинними цінностями, народною мудрістю та красою рідної природи. Тематичні розділи посібника  Моя професія — школяр Осінь збирає друзів Шукаємо мудрість у казках Книга — твій друг Моя сім’я — моя сила Хочеш бути щасливим — не будь лінивим Це моя Україна Розкрий таємниці зими-чарівниці Чи можна розумом силу побороти? Весняні дива навколо нас Найкращий лікар — сміх Літні пригоди  Особливу увагу приділено формуванню навичок роботи з книжкою: ознайомленню з її будовою, змістом, передмовою та умовними графічними позначками, пошуку потрібних творів. Запитання й творчі завдання до текстів сприяють усвідомленому читанню, розвитку уяви та вмінню висловлювати власні думки. Додаткові навчальні матеріали та «Щоденник читача» доступні за QR-кодом або посиланням, розміщеним у виданні. Посібник рекомендований для організації позакласного читання у школі та самостійних занять удома.]]></description>
-<quantity_in_stock>100</quantity_in_stock>
+<quantity_in_stock>98</quantity_in_stock>
 <param name="Автор">Ємельяненко О.В., Маркотенко Т.С.</param>
 <param name="Мова">українська</param>
 <param name="Вік">2 клас</param>
@@ -90583,6 +90611,22 @@
 <param name="ISBN">978-617-686-806-4, 978-617-686-802-6, 978-617-686-815-6, 978-617-686-807-1, 978-617-686-801-9, 978-617-686-806-4, 978-617-686-805-7, 978-617-686-804-0, 978-617-686-857-6, 978-617-686-856-9, 978-617-686-860-6, 978-617-686-834-7</param>
 <param name="Формат, розмір">110х145 мм</param>
 <param name="Видавництво">Весна</param></offer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
